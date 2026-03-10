@@ -1,0 +1,825 @@
+Scopus
+EXPORT DATE: 10 March 2026
+
+Lopes H.S., Remoaldo P., Ribeiro V., Martín-Vide J.
+AUTHOR FULL NAMES: Lopes, Hélder Silva (57204158098); Remoaldo, Paula (58085865100); Ribeiro, Vítor (57117396100); Martín-Vide, Javier (6603857794)
+57204158098; 58085865100; 57117396100; 6603857794
+The Impact of Climate Change on the Dynamics of the Urban Thermal Environment: The Case Study of the Touristic Area of Porto, Portugal
+(2024) Climate Change Management, Part F3973, pp. 191 - 214, Cited 4 times.
+DOI: 10.1007/978-3-031-72740-5_10
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85213974862&doi=10.1007%2F978-3-031-72740-5_10&partnerID=40&md5=4e00c124413babeb7bf1857906263146
+
+AFFILIATIONS: Lab2PT—Landscape, Heritage and Territory Laboratory/IN2PAST, Department of Geography, Institute of Social Sciences, University of Minho, Braga, 4710-057, Portugal; IdRA—Climatology Group, Department of Geography, University of Barcelona, Barcelona, 08001, Spain; Department of Teacher Training, ESE de Paula Frassinetti, Porto, 4000-225, Portugal
+ABSTRACT: Urban Heat Island (UHI), tends to exacerbate existing differences between urban and rural areas, with the difference between the temperatures in the city and nearby rural areas depending mainly on the city’s population. The UHI is generally quantified using Air Temperature (AT), although Remote Sensing data can also be used to provide values for Land Surface Temperature (LST) throughout the entire study area. The aim of this current chapter is to identify the primary critical areas of UHI, taking into consideration the issues it poses to human health. The UHIair intensity was analyzed at 37 points in the Porto Metropolitan Area. The estimation of LST allowed us to identify the spatial patterns of this variable, as well as the most and least critical areas with the highest intensity of Surface Urban Heat Island (UHIsurf) for the period between 2005 and 2018. Then, some criteria were parameterized to define the Air Urban Heat Island (UHIair). A thermohygrometer and an anemometer were used to define measurement points for AT, relative humidity (RH%) and wind speed (WS) along a transept that crosses the city of Porto. The survey period was July–August 2019, December–February 2020, and July–August 2020. The area with the highest average intensity of the UHI corresponds to the central core of Porto, where São Bento railway station and Avenida dos Aliados are located, areas with a high volume of motor vehicles and greater passenger traffic. The results of the present study serve as an indicator for the improvement of thermal comfort in areas with high recreational and leisure value (or potential) in the Porto Metropolitan Area. Finally, some measures have been developed aimed at improving the comfort of those who visit these spaces in the city, taking into account a fundamental condition for the use of urban space—the relationship between society and nature. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2024.
+AUTHOR KEYWORDS: Air and surface temperature; Leisure; Porto metropolitan area; Urban heat island; Urban planning
+REFERENCES: Alcoforado M.J., Andrade H., Nocturnal urban heat island in Lisbon (Portugal): Main features and modelling attempts, Theoret Appl Climatol, 84, pp. 151-159, (2006); 
+Alcoforado M.J., Andrade H., Lopes A., Vasconcelos J., Application of climatic guidelines to urban planning, The Example of Lisbon (Portugal). Landsc Urban Plan, 90, 1-2, pp. 56-65, (2009); 
+Amorim M., Monteiro A., As temperaturas intraurbanas: Exemplos do Brasil e de Portugal. Confins, Revue Franco-brésilienne De Géographie/Revista Franco-Brasilera De Geografia (13), (2011); 
+Balchin W.G.V., Pye N., A micro-climatological investigation of bath and the surrounding district, Q J R Meteorol Soc, 73, 317-318, pp. 297-323, (1947); 
+Basu R., Ostro B.D., A multicounty analysis identifying the populations vulnerable to mortality associated with high ambient temperature in California, Am J Epidemiol, 168, 6, pp. 632-637, (2008); 
+Battista G., Evangelisti L., Guattari C., de Lieto V.E., de Lieto V.R., Asdrubali F., Urban heat Island mitigation strategies: Experimental and numerical analysis of a university campus in Rome (Italy), Sustainability, 12, 19, (2020); 
+Dubois C., Cloutier G., Potvin A., Adolphe L., Joerin F., Design support tools to sustain climate change adaptation at the local level: A review and reflection on their suitability, Front Archit Res, 4, 1, pp. 1-11, (2015); 
+Effat H.A., Hassan O.A.K., Change detection of urban heat islands and some related parameters using multi-temporal Landsat images; a case study for Cairo city, Egypt, Urban Clim, 10, pp. 171-188, (2014); 
+Eum J.H., Scherer D., Fehrenbach U., Woo J.H., Development of an urban landcover classification scheme suitable for representing climatic conditions in a densely built-up Asian megacity, Landsc Urban Plan, 103, 3-4, pp. 362-371, (2011); 
+Forman R.T., Urban Ecology: Science of Cities, (2014); 
+Gartland L.M., Heat Islands: Understanding and Mitigating Heat in Urban Areas, (2012); 
+Heaviside C., Cai X.M., Vardoulakis S., The effects of horizontal advection on the urban heat island in Birmingham and the West Midlands, United Kingdom during a heatwave, Q J R Meteorol Soc, 141, 689, pp. 1429-1441, (2015); 
+Howard L., The Climate of London: Deduced from Meteorological Observations, Made at Different Places in the Neighbourhood of the Metropolis (Vol, (1818); 
+Global Warming of 1.5 C, (2018); 
+Kravchenko J., Abernethy A.P., Fawzy M., Lyerly H.K., Minimization of heatwave morbidity and mortality, Am J Prev Med, 44, 3, pp. 274-282, (2013); 
+Kuttler W., The urban climate-basic and applied aspects, Urban Ecology: An International Perspective on the Interaction between Humans and Nature, pp. 233-248, (2008); 
+Lafortezza R., Carrus G., Sanesi G., Davies C., Benefits and well-being perceived by people visiting green spaces in periods of heat stress, Urban for Urban Green, 8, 2, pp. 97-108, (2009); 
+Lemus-Canovas M., Martin-Vide J., Moreno-Garcia M.C., Lopez-Bustins J.A., Estimating Barcelona’s metropolitan daytime hot and cold poles using Landsat-8 Land Surface Temperature, Sci Total Environ, 699, (2020); 
+Lopes A., O sobreaquecimento das cidades. Causas e medidas para a mitigação da ilha de calor de Lisboa, Territorium, 15, pp. 39-52, (2008); 
+Ma J., Chen S., Hu X., Liu P., Liu L., Spatial-temporal variation of the land surface temperature field and present-day tectonic activity, Geosci Front, 1, 1, pp. 57-67, (2010); 
+Madureira H., Monteiro A., Cruz S., Where to go or where not to go—a method for advising communities during extreme temperatures, Climate, 9, 3, (2021); 
+Martin-Vide J., Moreno-Garcia M.C., Probability values for the intensity of Barcelona’s urban heat island (Spain), Atmos Res, 240, (2020); 
+Martin-Vide J., Sarricolea P., Moreno-Garcia M.C., On the definition of urban heat island intensity: The “rural” reference, Front Earth Sci, 3, (2015); 
+McGeehin M.A., Mirabelli M., The potential impacts of climate variability and change on temperature-related morbidity and mortality in the United States, Environ Health Perspect, 109, 2, pp. 185-189, (2001); 
+Mirzaei P.A., Haghighat F., Approaches to study urban heat island–abilities and limitations, Build Environ, 45, 10, pp. 2192-2201, (2010); 
+Monteiro A., O Clima Urbano Do Porto: contribuição Para a definição Das estratégias De Planeamento E Ordenamento Do território. Tese De Doutoramento Em Geografia, (1993); 
+Moreno-Garcia M.C., Intensity and form of the urban heat island in Barcelona, Int J Climatol, 14, 6, pp. 705-710, (1994); 
+Moreno-Garcia M.C., Pardo J.A.S., El Estudio De La Isla De Calor Urbana En El ámbito mediter-ráneo: Una revisión bibliográfica, (2016); 
+Niemela J., Breuste J.H., Guntenspergen G., McIntyre N.E., Elmqvist T., James P., Urban ecology: Patterns, processes, And Applications, (2011); 
+Odindi J.O., Bangamwabo V., Mutanga O., Assessing theValue ofUrbanGreen Spaces inMitigatingMulti-SeasonalUrban Heat usingMODISLand SurfaceTemperature (LST) andLandsat 8 data, International Journal of Environmental Research, 9, 1, pp. 9-18, (2015); 
+Oke T.R., The Surface Energy Budgets of Urban Areas. Modeling the Urban Boundary Layer, pp. 1-52, (1987); 
+Oke T.R., The heat island of the urban boundary layer: Characteristics, causes and effects, Wind Climate in Cities, pp. 81-107, (1995); 
+Parastatidis D., Mitraka Z., Chrysoulakis N., Abrams M., Online global land surface temperature estimation from Landsat, Remote Sens, 9, 12, (2017); 
+Patz J.A., Campbell-Lendrum D., Holloway T., Foley J.A., Impact of regional climate change on human health, Nature, 438, 7066, pp. 310-317, (2005); 
+Pei Y., Pei Q., Lee H.F., Qiu M., Yang Y., Epidemics in pre-industrial Europe: Impacts of climate change, economic well-being, and population, Anthropocene, 37, (2022); 
+Rodriguez L.R., Ramos J.S., de la Flor F.J.S., Dominguez S.A., Analyzing the urban heat Island: Comprehensive methodology for data gathering and optimal design of mobile transects, Sustain Cities Soc, 55, (2020); 
+Silva Lopes H., Remoaldo P.C., Ribeiro V., Martin-Vide J., Perceptions of human thermal comfort in an urban tourism destination—a case study of Porto (Portugal), Build Environ, 205, (2021); 
+Silva Lopes H., Remoaldo P.C., Ribeiro V., Martin-Vide J., Análise do ambiente térmico urbano e áreas potencialmente expostas ao calor extremo no município do Porto (Portugal), Cuadernos De Geografía: Revista Colombiana De Geografía, 31, 2, pp. 281-302, (2022); 
+Silva Lopes H., Remoaldo P.C., Ribeiro V., Martin-Vide J., A comprehensive methodology for assessing outdoor thermal comfort in touristic city of Porto (Portugal), Urban Clim, 45, (2022); 
+Silva Lopes H., Remoaldo P.C., Ribeiro V., Martin-Vide J., Pathways for adapting tourism to climate change in an urban destination—evidences based on thermal conditions for the Porto Metropolitan Area (Portugal), J Environ Manag, 315, (2022); 
+Soltani A., Sharifi E., Daily variation of urban heat island effect and its correlations to urban greenery: A case study of Adelaide, Front Archit Res, 6, 4, pp. 529-538, (2017); 
+Teixeira E.I., Fischer G., van Velthuizen H., Walter C., Ewert F., Global hot-spots of heat stress on agricultural crops due to climate change, Agric for Meteorol, 170, pp. 206-215, (2013); 
+Telesca V., Lay-Ekuakille A., Ragosta M., Giorgio G.A., Lumpungu B., Effects on public health of heat waves to improve the urban quality of life, Sustainability, 10, 4, (2018); 
+Thornton P.K., Ericksen P.J., Herrero M., Challinor A.J., Climate variability and vulnerability to climate change: A review, Glob Change Biol, 20, 11, pp. 3313-3328, (2014); 
+Unger J., Savic S., Gal T., Modelling of the annual mean urban heat island pattern for planning of representative urban climate station network, Adv Meteorol, 2011, (2011); 
+Voogt J.A., Oke T.R., Thermal remote sensing of urban climates, Remote Sens Environ, 86, 3, pp. 370-384, (2003); 
+Weng Q., Thermal infrared remote sensing for urban climate and environmental studies: Methods, applications, and trends, ISPRS J Photogramm Remote Sens, 64, 4, pp. 335-344, (2009); 
+Weng Q., Lu D., Schubring J., Estimation of land surface temperature–vegetation abundance relationship for urban heat island studies, Remote Sens Environ, 89, 4, pp. 467-483, (2004); 
+Weng Q., Fu P., Gao F., Generating daily land surface temperature at Landsat resolution by fusing Landsat and MODIS data, Remote Sens Environ, 145, pp. 55-67, (2014); 
+Yuan F., Bauer M.E., Comparison of impervious surface area and normalized difference vegetation index as indicators of surface urban heat island effects in Landsat imagery, Remote Sens Environ, 106, 3, pp. 375-386, (2007); 
+Yuan F., Bauer M.E., Heinert N.J., Holden G.R., Multi-level land cover mapping of the Twin Cities (Minnesota) metropolitan area with multi-seasonal Landsat TM/ETM+ data, Geocarto Int, 20, 2, pp. 5-13, (2005); 
+Zhao L., Oppenheimer M., Zhu Q., Baldwin J.W., Ebi K.L., Bou-Zeid E., Liu X., Interactions between urban heat islands and heat waves, Environ Res Lett, 13, 3, (2018)
+CORRESPONDENCE ADDRESS: H.S. Lopes; Lab2PT—Landscape, Heritage and Territory Laboratory/IN2PAST, Department of Geography, Institute of Social Sciences, University of Minho, Braga, 4710-057, Portugal; email: d12906@ics.uminho.pt
+PUBLISHER: Springer Science and Business Media Deutschland GmbH
+ISSN: 16102002
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Climate Change Manag.
+DOCUMENT TYPE: Book chapter
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Teotónio I., Silva C.M., Cruz C.O.
+AUTHOR FULL NAMES: Teotónio, Inês (57194455355); Silva, Cristina Matos (14028996600); Cruz, Carlos Oliveira (58077187200)
+57194455355; 14028996600; 58077187200
+Eco-solutions for urban environments regeneration: The economic value of green roofs
+(2018) Journal of Cleaner Production, 199, pp. 121 - 135, Cited 94 times.
+DOI: 10.1016/j.jclepro.2018.07.084
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85053084383&doi=10.1016%2Fj.jclepro.2018.07.084&partnerID=40&md5=11e4a38e539a8ecc2ab07b5a70ae555b
+
+AFFILIATIONS: Instituto Superior Técnico, University of Lisbon, Av. Rovisco Pais, Lisbon, 1049-001, Portugal; Instituto Superior Técnico, University of Lisbon, CERIS, Department of Civil Engineering and Architecture and Georesources, Av. Rovisco Pais, Lisbon, 1049-001, Portugal
+ABSTRACT: The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value. © 2018 Elsevier Ltd
+AUTHOR KEYWORDS: Case study; Cleaner urban environment; Cost-benefit analysis; Green roofs; Sensitivity analysis; Sustainable regeneration
+INDEX KEYWORDS: Costs; Decision making; Economic analysis; Economic and social effects; Energy utilization; Fire insurance; Noise abatement; Roofs; Sensitivity analysis; Sound insulation; Sustainable development; Urban planning; Water management; Water pollution; Decision making process; Ecological preservation; Green roof; Photovoltaic performance; Storm-water managements; Sustainable regeneration; Urban environments; Urban Heat Island Effects; Cost benefit analysis
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT, PD/BD/135172/2017
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT
+FUNDING TEXT 1: This work was partly supported by the FCT (Fundação para a Ciência e a Tecnologia) through scholarship PD/BD/135172/2017 .
+REFERENCES: Adam K., Hoolohan V., Gooding J., Knowland T., Bale C.S.E., Tomlin A.S., Methodologies for city-scale assessment of renewable energy generation potential to inform strategic energy infrastructure investment, Cities, 54, pp. 45-56, (2016); 
+AdLVT, Águas de Lisboa e Vale do Tejo - Grupo Águas de Portugal [WWW Document], (2016); 
+Aflaki A., Mirnezhad M., Ghaffarianhoseini A., Ghaffarianhoseini A., Omrany H., Wang Z.-H., Akbari H., Urban heat island mitigation strategies: a state-of-the-art review on Kuala Lumpur, Singapore and Hong Kong, Cities, 62, pp. 131-145, (2017); 
+Akbary H., Energy saving potentials and air quality benefits of urban heat island mitigation, Sol. Energy, pp. 1-19, (2005); 
+Ascione F., Bianco N., de' Rossi F., Turni G., Vanoli G.P., Green roofs in European climates. Are effective solutions for the energy savings in air-conditioning?, Appl. Energy, 104, pp. 845-859, (2013); 
+Bianchini F., Hewage K., Probabilistic social cost-benefit analysis for green roofs: a lifecycle approach, Build. Environ., 58, pp. 152-162, (2012); 
+Blackhurst M., Hendrickson C., Asce D.M., Matthews H.S., Asce A.M., Cost-effectiveness of green roofs, J. Architect. Eng., 16, pp. 136-143, (2010); 
+Breuning J., Fire & wind on extensive green roofs, Proceedings of the Sixth Annual Greening Rooftops for Sustainable Communities Conference Awards & Trade Show, pp. 1-6, (2008); 
+Carter T., Keeler A., Life-cycle cost–benefit analysis of extensive vegetated roof systems, J. Environ. Manag., 87, pp. 350-363, (2008); 
+Carvalho D., Martins H., Marta-Almeida M., Rocha A., Borrego C., Urban resilience to future urban heat waves under a climate change scenario: a case study for Porto urban area (Portugal), Urban Clim., 19, pp. 1-27, (2017); 
+Chemisana D., Lamnatou C., Photovoltaic-green roofs: an experimental evaluation of system performance, Appl. Energy, 119, pp. 246-256, (2014); 
+Claus K., Rousseau S., Public versus private incentives to invest in green roofs: a cost benefit analysis for Flanders, Urban For. Urban Green., 11, pp. 417-425, (2012); 
+CML, Lisbon's Municipal Council (In Portuguese) [WWW Document], (2016); 
+Collier M.J., Nedovic-Budic Z., Aerts J., Connop S., Foley D., Foley K., Newport D., McQuaid S., Slaev A., Verburg P., Transitioning to resilience and sustainability in urban communities, Cities, 32, (2013); 
+Connelly M., Hodgson M., Thermal and acoustical performance of green roofs: sound transmission loss of green roofs, Greening Rooftops for Sustainable Communities Conference, pp. 1-11, (2008); 
+CYPE, Gerador de preços para construção civil. Portugal. CYPE Ingenieros, S.A. [WWW Document], (2016); 
+ERSE, Energy Services Regulatory Entity (In Portuguese) [WWW Document], (2016); 
+European Commission, Guide to Cost-benefit Analysis of Investment Projects: Economic Appraisal Tool for Cohesion Policy 2014-2020, (2014); 
+Filho W.L., Icaza L.E., Neht A., Klavins M., Morgan E.A., Coping with the impacts of Urban Heat Islands A literature based study on understanding urban heat vulnerability and the need for resilience in cities in a global climate change context, J. Clean. Prod., (2017); 
+Fioretti R., Palla A., Lanza L.G., Principi P., Green roof energy and water related performance in the Mediterranean climate, Build. Environ., 45, pp. 1890-1904, (2010); 
+FLL, Guidelines for the planning, construction and maintenance of green roofing - green roofing guideline, (2008); 
+Gilbert R.J., Re-greening Washington, DC: a Green Roof Vision Based on Quantifying Storm Water and Air Quality Benefits, Green Roofs for Healthy Cities, (2005); 
+idealista [WWW Document], (2016); 
+INE, INE - Statistics Portugal (in Portuguese) [WWW document], (2016); 
+Maibach M., Schreyer C., Sutter D., van Essen H.P., Boon B.H., Smokers R., Schroten A., Doll C., Pawlowska B., Bak M., Handbook on Estimation of External Costs in the Transport Sector, Internalisation Measures and Policies for All External Cost of Transport (IMPACT), (2008); 
+Mentes J., Raes D., Hermy M., Green roofs as a tool for solving the rainwater runoff problem in the urbanized 21st century?, Landsc. Urban Plann., 77, pp. 217-226, (2006); 
+Niu H., Clark C., Zhou J., Adriaens P., Scaling of economic benefits from green roof implementation in Washington, DC, Environ. Sci. Technol., 44, pp. 4302-4308, (2010); 
+Nurmi V., Votsis A., Perrels A., Lehvavirta S., Cost-benefit Analysis of Green Roofs in Urban Areas: Case Study in Helsinki. Helsinki, (2013); 
+Okteleseguros, [WWW Document], (2016); 
+ProDeR, Minimum physical reference productivities [WWW Document], (2011); 
+Rowe D.B., Green roofs as a means of pollution abatement, Environ. Pollut., 159, pp. 2100-2110, (2011); 
+Saiz S., Kennedy C., Bass B., Pressnail K., Comparative Life Cycle Assessment of Standard and Green Roofs, 40, pp. 4312-4316, (2006); 
+Silva C.M., Flores-Colen I., Coelho A., Green roofs in Mediterranean areas – survey and maintenance planning, Build. Environ., 94, pp. 131-143, (2015); 
+Silva C.M., Gomes M.G., Silva M., Green roofs energy performance in Mediterranean climate, Energy Build., 116, pp. 318-325, (2016); 
+SIMA, Price of Farming Products. [WWW Document], (2018); 
+Speak A.F., Rothwell J.J., Lindley S.J., Smith C.L., Urban particulate pollution reduction by four species of green roof vegetation in a UK city, Atmos. Environ., 61, pp. 283-293, (2012); 
+Sproul J., Wan M.P., Mandel B.H., Rosenfeld A.H., Economic comparison of white, green, and black flat roofs in the United States, Energy Build., 71, pp. 20-27, (2014); 
+Steusloff S., Input and output of airborne aggressive substances on green roofs in Karlsruhe, Urban Ecol., pp. 144-148, (1998); 
+The Green Roof Centre [WWW Document], (2016); 
+USG, Technical Support Document: -Technical Update of the Social Cost of Carbon for Regulatory Impact Analysis - under Executive Order 12866, (2016); 
+Van Renterghem T., Botteldooren D., In-situ measurements of sound propagating over extensive green roofs, Build. Environ., 46, pp. 729-738, (2011); 
+Vegetal I.D., Green innovation for smart cities [WWW Document], (2016); 
+Wong N.H., Tay S.F., Wong R., Ong C.L., Sia A., Life cycle cost analysis of rooftop gardens in Singapore, Build. Environ., 38, pp. 499-509, (2003); 
+Yang J., Yu Q., Gong P., Quantifying air pollution removal by green roofs in Chicago, Atmos. Environ., 42, pp. 7266-7273, (2008); 
+Zinco, ZinCo green roof systems [WWW document], (2016); 
+Ziogou I., Michopoulos A., Voulgari V., Zachariadis T., Energy, environmental and economic assessment of electricity savings from the operation of green roofs in urban office buildings of a warm Mediterranean region, J. Clean. Prod., 168, pp. 346-356, (2017)
+CORRESPONDENCE ADDRESS: C.M. Silva; Instituto Superior Técnico, University of Lisbon, CERIS, Department of Civil Engineering and Architecture and Georesources, Lisbon, Av. Rovisco Pais, 1049-001, Portugal; email: cristina.matos.silva@tecnico.ulisboa.pt
+PUBLISHER: Elsevier Ltd
+ISSN: 09596526
+CODEN: JCROE
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: J. Clean. Prod.
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Cavazzani S., Bertolin C., Lobaccaro G., Fan H., Meireles I., Silva C.M., Sousa V.
+AUTHOR FULL NAMES: Cavazzani, S. (36924613900); Bertolin, C. (25823678000); Lobaccaro, G. (55979502000); Fan, H. (55368902500); Meireles, I. (26423090900); Silva, C.M. (14028996600); Sousa, V. (57191835953)
+36924613900; 25823678000; 55979502000; 55368902500; 26423090900; 14028996600; 57191835953
+Multiparameter vegetative stress index to estimate green roof well-being within urban green infrastructure
+(2026) Big Earth Data, Cited 0 times.
+DOI: 10.1080/20964471.2025.2596462
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-105027945477&doi=10.1080%2F20964471.2025.2596462&partnerID=40&md5=8c0985da4e5ff165fd2037e951fce33c
+
+AFFILIATIONS: Department of Mechanical and Industrial Engineering, NTNU, Trondheim, Norway; Department of Physics and Astronomy, University of Padova, Padova, Italy; Osservatorio Astronomico di Padova, INAF - Istituto Nazionale di Astrofisica, Padova, Italy; Department of Civil and Environmental Engineering, Faculty of Engineering, NTNU, Trondheim, Norway; Department of Civil Engineering, RISCO, University of Aveiro, Campus Universitário de Santiago, Aveiro, Portugal; Department of Civil Engineering, Architecture and Environment, CERIS, IST-Universidade de Lisboa, Lisbon, Portugal
+ABSTRACT: Nature-based solutions are increasingly being adopted worldwide to enhance urban sustainability and mitigate climate change impacts. Among them, green roofs (GRs) are widely promoted through policies offering technical support, tax benefits, and financial incentives, with some cities mandating GRs in new buildings. Since vegetation drives most GR-related benefits, such as urban heat island (UHI) mitigation, stormwater regulation, biodiversity, and carbon capture, monitoring its well-being is essential. This study introduces two novel satellite-based indices to assess GR vegetation health. The Vegetative Stress Index (VSI) is a single-parameter tool that tracks annual vegetation growth trends. The Multiparameter Vegetative Stress Index (MVSI) integrates climatic and urban variables to evaluate their combined influence on the Normalized Difference Vegetation Index (NDVI). Both indices were applied to Lisbon, Portugal, named European Green Capital in 2020 for its efforts in expanding green spaces. Results demonstrate that VSI and MVSI effectively capture long-term improvements in vegetative well-being across GRs, reflected in significant NDVI increases. Compared to other urban green spaces, GRs show enhanced vegetation resilience, underscoring their added value. These indices offer a practical, scalable method for urban planners and policymakers to monitor and support green infrastructure development and performance over time. © 2026 The Author(s). Published by Taylor & Francis Group and Science Press on behalf of the International Society for Digital Earth, supported by the International Research Center of Big Data for Sustainable Development Goals.
+AUTHOR KEYWORDS: climate change; green roofs; satellite data; statistical analysis; urban heat island; Vegetation index
+INDEX KEYWORDS: Big data; Carbon capture; Carbon capture and utilization; Green buildings; Scalability; Statistical methods; Sustainable development; Taxation; Urban planning; Vegetation; Green infrastructure; Green roof; Multiparameters; Normalized difference vegetation index; Satellite data; Stress indices; Urban heat island; Urban sustainability; Vegetation index; Well being; Climate change
+REFERENCES: Aboelata A., Vegetation in different street orientations of aspect ratio (H/W 1:1) to mitigate UHI and reduce buildings’ energy in arid climate, Building and Environment, 172, (2020); 
+Adeyeri O.E., Zhou W., Ndehedehe C.E., Wang X., Global vegetation, moisture, thermal and climate interactions intensify compound extreme events, Science of the Total Environment, 912, (2024); 
+Anees S.A., Mehmood K., Rehman A., Rehman N.U., Muhammad S., Shahzad F., Hussain K., Luo M., Alarfaj A.A., Alharbi S.A., Khan W.R., Unveiling fractional vegetation cover dynamics: A spatiotemporal analysis using MODIS NDVI and machine learning, Environmental and Sustainability Indicators, 24, (2024); 
+Baniya B., Techato K., Ghimire S., Chipi-Shrestha G., A review of green roofs to mitigate urban heat island and Kathmandu Valley in Nepal, Applied Ecology and Environmental Sciences, 6, 4, pp. 137-152, (2018); 
+Beck P.S.A., Atzberger C., Hogda K., Johansen A.B., Skidmore A.K., Improved monitoring of vegetation dynamics at very high latitudes: A new method using MODIS NDVI, Remote Sensing of Environment, 100, 3, pp. 321-334, (2006); 
+Berardi U., The outdoor microclimate benefits and energy saving resulting from green roofs retrofits, Energy and Buildings, 121, pp. 217-229, (2016); 
+Berardi U., GhaffarianHoseini A., GhaffarianHoseini A., State-of-the-art analysis of the environmental benefits of green roofs, Applied Energy, 115, pp. 411-428, (2014); 
+Besir A.B., Cuce E., Green roofs and facades: A comprehensive review, Renewable and Sustainable Energy Reviews, 82, pp. 915-939, (2018); 
+Brown J.F., Howard D., Wylie B., Frieze A., Ji L., Gacke C., Application-ready expedited MODIS data for operational land surface monitoring of vegetation condition, Remote Sensing, 7, 12, pp. 16226-16240, (2015); 
+Carvalho D., High-resolution surface temperature changes for Portugal under CMIP6 future climate scenarios, Scientific Reports, 14, 1, (2024); 
+Cavazzani S., Bertolin C., Ortolani S., Giordano C., Descloitres J., Fiorentin P., Victori G.R., Irbah Y., Delanoe A., Berto J.F., Ziad A., Aerosol-cloud interactions at the four candidate sites of the ANAtOLIA project, RAS Techniques and Instruments, 2, 1, pp. 420-431, (2023); 
+Cavazzani S., Ortolani S., Zitelli V., Maruccia Y., Fraction of clear skies above astronomical sites: A new analysis from the GOES12 satellite, Monthly Notices of the Royal Astronomical Society, 411, 2, pp. 1271-1283, (2011); 
+Cavazzani S., Zitelli V., Ortolani S., Long-term analysis of clear sky at astronomical sites: A comparison between polar and geostationary satellites, Monthly Notices of the Royal Astronomical Society, 452, 2, pp. 2185-2194, (2015); 
+Biodiversidade na cidade de Lisboa: uma estratégia para 2020, Documento técnico, (2015); 
+De Cristo E., Evangelisti L., Barbaro L., De Lieto Vollaro R., Asdrubali F., A systematic review of green roofs’ thermal and energy performance in the Mediterranean region, Energies, 18, 10, (2025); 
+Biodiversity strategy for 2030 - bringing nature back into our lives. COM(2020) 380 final, communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions EU, (2020); 
+Ellena M., Melis G., Zengarini N., DiGangi E., Ricciardi G., Mercogliano P., Costa G., Micro-scale UHI risk assessment on the heat-health nexus within cities by looking at socio-economic factors and built environment characteristics: The Turin case study (Italy), Urban Climate, 49, (2023); 
+Ji L., Shu C., Gaur A., Wang L., Lacasse M., A state-of-the-art review of studies on urban green infrastructure for thermal resilient communities, Building and Environment, 257, (2024); 
+Karimi A., Moreno-Rangel D., Garcia-Martinez A., Granular mapping of UHI and heatwave effects: Implications for building performance and urban resilience, Building and Environment, 273, (2025); 
+Lai D., Liu Y., Liao M., Yu B., Effects of different tree layouts on outdoor thermal comfort of green space in summer Shanghai, Urban Climate, 47, (2023); 
+Libralesso T., Oliveira Cruz C., Matos Silva C., Manso M., Green infrastructure and public policies: An international review of green roofs and green walls incentives, Land Use Policy, 96, (2020); 
+Lobaccaro G., Acero J.A., Comparative analysis of green actions to improve outdoor thermal comfort inside typical urban street canyons, Urban Climate, 14, 2, pp. 251-267, (2015); 
+Lobaccaro G., Acero J.A., Sanchez Martinez G., Padro A., Laburu T., Fernandez G., Effects of orientations, aspect ratios, pavement materials and vegetation elements on thermal stress inside typical urban canyons, International Journal of Environmental Research and Public Health, 16, 19, (2019); 
+Lu L., Kuenzer C., Wang C., Guo H., Li Q., Evaluation of three MODIS-derived vegetation index time series for dryland vegetation dynamics monitoring, Remote Sensing, 7, 6, pp. 7597-7614, (2015); 
+Makvandi M., Li B., Elsadek M., Khodabakhshi Z., Ahmadi M., The interactive impact of building diversity on the thermal balance and micro-climate change under the influence of rapid urbanization, Sustainability, 11, 6, (2019); 
+Manso M., Teotonio I., Matos Silva C., Oliveira Cruz C., Green roof and green wall benefits and costs: A review of the quantitative evidence, Renewable and Sustainable Energy Reviews, 135, (2021); 
+Meroni M., Fasbender D., Rembold F., Atzberger C., Klisch A., Near real-time vegetation anomaly detection with MODIS NDVI: Timeliness vs. accuracy and effect of anomaly computation options, Remote Sensing of Environment, 221, pp. 508-521, (2019); 
+Ogut O., De Finis R., Tzortzi N., Lamanna J.G., Bertolin C., Assessing climatic stress in vegetation: A statistical-driven approach to predict thermal “degradation” parameters via passive thermography, Macromolecular Symposia, 413, 3, (2024); 
+Ogut O., Tzortzi J., Cavazzani N.S., Bertolin C., Evaluating the urban heat mitigation potential of a living wall in Milan: One year of microclimate monitoring, Land, 13, 6, (2024); 
+Philip S., Kew S., Vautard R., Pinto I., Vahlberg M., Singh R., Driouech F., Lguensat R., Barnes C., Otto F., Extreme April heat in Spain, Portugal, Morocco & Algeria almost impossible without climate change, (2023); 
+Pokhariyal S., Patel N.R., Comparison of empirical remote sensing based models for the estimation of gross primary productivity using eddy covariance and satellite data over agroecosystem, Tropical Ecology, 62, 4, pp. 600-611, (2021); 
+Priya U.K., Senthil R., A review of the impact of the green landscape interventions on the urban microclimate of tropical areas, Building and Environment, 205, (2021); 
+Aprovado pela Resolução do Conselho de Ministros, (2020); 
+Pumo D., Alongi F., Cannarozzo M., Noto L.V., Climate adaptive urban measures in Mediterranean areas: Thermal effectiveness of an advanced multilayer green roof installed in Palermo (Italy), Building and Environment, 243, (2023); 
+Quaas J., Gryspeerdt E., Chapter 12 - Aerosol-cloud interactions in liquid clouds, Aerosols and climate, pp. 489-544, (2022); 
+Portugal climate resilience policy indicator. This report is part of climate resilience policy indicator, (2021); 
+Santamouris M., Cooling the cities - a review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments, Solar Energy, 103, pp. 682-703, (2014); 
+Santos T., Freire S., Improving flood risk management in the city of Lisbon: Developing a detailed and updated map of imperviousness using satellite imagery, Topics in medical image processing and computational vision. Lecture notes in computational vision and biomechanics, 8, pp. 291-305, (2013); 
+Shafique M., Kim R., Rafiq M., Green roof benefits, opportunities and challenges-a review, Renewable and Sustainable Energy Reviews, 90, pp. 757-773, (2018); 
+Sharma A., Goyal H., A comprehensive review of the empirical and nonempirical literature on green roofs, Journal of Architectural Engineering, 29, 4, (2023); 
+Sims D.A., Gamon J.A., Estimation of vegetation water content and photosynthetic tissue area from spectral reflectance: A comparison of indices based on liquid water and chlorophyll absorption features, Remote Sensing of Environment, 84, 4, pp. 526-537, (2003); 
+Soares P.M.M., Lima D.C.A., Water scarcity down to earth surface in a Mediterranean climate: The extreme future of soil moisture in Portugal, Journal of Hydrology, 615, (2022); 
+Sommese F., Nature-based solutions to enhance urban resilience in the climate change and post-pandemic era: A taxonomy for the built environment, Buildings, 14, 7, (2024); 
+Susca T., Green roofs to reduce building energy use? A review on key structural factors of green roofs and their effects on urban climate, Building and Environment, 162, (2019); 
+Tang X., Ma M., Ding Z., Xu X., Yao L., Huang X., Gu Q., Song L., Remotely monitoring ecosystem water use efficiency of grassland and cropland in China’s arid and semi-arid regions with MODIS data, Remote Sensing, 9, 6, (2017); 
+Taylor J.R., Introduction to error analysis (Texts and Manu- Als, Zanichelli), (1999); 
+Thanvisitthpon N., Statistically validated urban heat island risk indicators for UHI susceptibility assessment, International Journal of Environmental Research and Public Health, 20, 2, (2023); 
+Theeuwes N.E., Steeneveld G.-J., Ronda R.J., Holtslag A.A.M., A diagnostic equation for the daily maximum urban heat island effect for cities in Northwestern Europe, International Journal of Climatology, 37, 1, pp. 443-454, (2016); 
+Tsiouni M., Chatzidimopoulos M., Lagoudas C., Loridas A., Baliktsis S., Foudoulis G., Precision viticulture using multiple sensors and aerial robotics (VITISENSE) for better financial outcomes and disease management practices, Proceedings SPIE, 13212, (2024); 
+Wollschlager N., Schlink U., Trabitzsch R., Moeller L., Weather dynamics affect the long-term thermal and hydrological performance of different green roof designs, Science of the Total Environment, 957, (2024); 
+Wu C., Gonsamo A., Zhang F., Chen J., The potential of the greenness and radiation (GR) model to interpret 8-day gross primary production of vegetation, ISPRS Journal of Photogrammetry and Remote Sensing, 88, pp. 69-79, (2014); 
+Xiao X., Hollinger D., Aber J., Goltz M., Eric A.D., Zhang Q., Moore B.I.I.I., Satellite-based modeling of gross primary production in an evergreen needle leaf forest, Remote Sensing of Environment, 89, 4, pp. 519-534, (2004); 
+Xiao X., Zhang Q., Saleska S., Hutyra L., DeCamargo P., Wofsy S., Frolking S., Boles S., Keller M., Moore B., Satellite based modeling of gross primary production in a seasonally moist tropical evergreen forest, Remote Sensing of Environment, 94, 1, pp. 105-122, (2005); 
+Xiao Z., Liang S., Wang J., Jiang B., Li X., Real-time retrieval of leaf area index from MODIS time series data, Remote Sensing of Environment, 115, 1, pp. 97-106, (2011); 
+Xue J., Qian X., Kang D.H., Hunter J.G., Plant density and health evaluation in green stormwater infrastructure using unmanned-aerial-vehicle-based imagery, Applied Sciences, 14, 10, (2024); 
+Yin H., Zhao X., Urban heat island analysis based on high resolution measurement data: A case study in Beijing, Sustainable Cities and Society, 106, (2024); 
+Yin S., Lang W., Xiao Y., The synergistic effect of street canyons and neighbourhood layout design on pedestrian-level thermal comfort in hot-humid area of China, Sustainable Cities and Society, 49, (2019); 
+Zahir I.L.M., Nuskiya M.H.F., Pinnawala Sangasumana, Athem Lebbe Iyoob, Meerasa Lewai Fowzul Ameer, monitoring urban green space using remote sensing derived-vegetation indices in Colombo District, Sri Lanka, Procedia Computer Science, 236, pp. 248-256, (2024); 
+Zhang F., Zhang Z., Long Y., Zhang L., Integration of Sentinel-3 OLCI land products and MERRA2 meteorology data into light use efficiency and vegetation index-driven models for modeling gross primary production, Remote Sensing, 13, 5, (2021); 
+Zhang L., Zhou D., Fan J., Guo Q., Chen S., Wang R., Li Y., Contrasting the performance of eight satellite-based GPP models in water-limited and temperature-limited grassland ecosystems, Remote Sensing, 11, 11, (2019)
+CORRESPONDENCE ADDRESS: C. Bertolin; Department of Mechanical and Industrial Engineering (MTP), Norwegian University of Science and Technology (NTNU), Trondheim, Gløshaugen, Richard Birkelands vei 2b, 7034, Norway; email: chiara.bertolin@ntnu.no
+PUBLISHER: Taylor and Francis Ltd.
+ISSN: 20964471
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Big Earth Data
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Article in press
+OPEN ACCESS: All Open Access; Gold Open Access; Green Open Access
+SOURCE: Scopus
+
+Lopes H.S., Vidal D.G., Cherif N., Silva L., Remoaldo P.C.
+AUTHOR FULL NAMES: Lopes, Hélder Silva (57204158098); Vidal, Diogo Guedes (57205490753); Cherif, Nadhima (59222256300); Silva, Lígia (7202198033); Remoaldo, Paula C. (58085865100)
+57204158098; 57205490753; 59222256300; 7202198033; 58085865100
+Green infrastructure and its influence on urban heat island, heat risk, and air pollution: A case study of Porto (Portugal)
+(2025) Journal of Environmental Management, 376, art. no. 124446, Cited 47 times.
+DOI: 10.1016/j.jenvman.2025.124446
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85216928294&doi=10.1016%2Fj.jenvman.2025.124446&partnerID=40&md5=d0d7ba0cde3fb2e38acd0d4c78b61f63
+
+AFFILIATIONS: Lab2PT – Landscape, Heritage and Territory Laboratory/IN2PAST/Department of Geography /ICS, University of Minho, Guimarães, Portugal; IdRA – Climatology Group/ Department of Geography/FGH, University of Barcelona, Barcelona, Spain; Higher School of Education Paula Frassinetti (ESEPF), Porto, Portugal; Centre for Functional Ecology—Science for People and the Planet (CFE), Associate Laboratory TERRA, Department of Life Sciences (DCV), University of Coimbra, Coimbra, Portugal; Laboratory for Management and Control of Animal and Environmental Resources in Semi-Arid Environments, Higher Agronomic Institute of Chott Meriem, Sousse, Tunisia; Centre for Territory, Environment and Construction (CTAC), School of Engineering, University of Minho, Guimarães, Portugal
+ABSTRACT: Green infrastructure plays a fundamental role in mitigating the effects of urban heat island. Vegetation may trap particulates and absorb pollutants like ozone, thus improving air quality. Understanding how green infrastructure reduces urban heat island and air pollution within specific urban zones can provide valuable insights for better urban design, improved environmental quality, and increased resident well-being. This study addresses the impact of green infrastructure deprivation on urban heat island effects, air pollution, and heat-related health risks in Porto, Portugal. The study employs a monitoring network to analyse the spatial distribution of air temperature and humidity throughout the city, although with specific gaps in coverage. With a focus on the role of urban green infrastructure in mitigating air urban heat island effects, this paper uses the data from Porto Digital's monitoring network between 2019 and 2022. Heat risk index assesses vulnerability to heat-related health risks by integrating land surface temperature, land cover, and demographic data through remote sensing. Green infrastructure mapping is conducted to quantify the spatial distribution of vegetation elements in the study area. The data analysis from 2019 to 2022 reveals that urban heat island intensity is more pronounced during the summer and at night. Approximately 32.6% of Porto is in areas with a high heat risk index, indicating increased vulnerability to heat-related health risks. The study finds that limited green infrastructure exacerbates this vulnerability, particularly in socioeconomically disadvantaged areas. Additionally, persistent air pollution hotspots, including elevated levels of ozone and particulate matter, contribute to the intensity of urban heat island. These findings underscore the need for integrating green infrastructure into urban planning to mitigate urban heat island and air pollution, improve urban resilience, and promote environmental justice. © 2025 The Authors
+AUTHOR KEYWORDS: Air pollution; Environmental justice; Green infrastructure deprivation; Heat risk index; Urban heat island; Urban resilience
+INDEX KEYWORDS: Air Pollutants; Air Pollution; Cities; Environmental Monitoring; Hot Temperature; Humans; Ozone; Portugal; Porto; Air quality; ozone; ozone; Environmental justice; Green infrastructure; Green infrastructure deprivation; Heat risk index; Monitoring network; Portugal; Risk indices; Urban heat island; Urban Heat Island Effects; Urban resilience; air temperature; atmospheric pollution; environmental justice; heat island; relative humidity; spatial distribution; urban planning; vulnerability; air pollution; air temperature; Article; case study; city; controlled study; data analysis; demographics; disadvantaged population; environmental health; environmental justice; environmental monitoring; environmental risk; green chemistry; green infrastructure; health hazard; heat; human; humidity; infrastructure; land use; meteorology; night; particulate matter; Portugal; public health; remote sensing; summer; urban area; urban heat island; vulnerability; air pollutant; high temperature; Atmospheric temperature
+CHEMICALS/CAS: ozone, 10028-15-6; Air Pollutants, ; Ozone, 
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT
+FUNDING DETAILS: Q3 MCTES
+FUNDING TEXT 1: This publication was supported by the Multiannual Funding of the Laboratory of Landscapes, Heritage and Territory (Lab2PT), Ref. UIP/04509/2020, financed by national funds (PIDDAC) through FCT/Q3 MCTES.
+REFERENCES: Alberti M., Urban patterns and ecosystem function, Advances in Urban Ecology, pp. 61-92, (2008); 
+Alcoforado M.J., Planning procedures towards high climatic quality cities, Example referring to Lisbon. Finisterra, 41, (2012); 
+Alves F., Leal C., Vidal D.G., Promover Territórios Resilientes e Saudáveis num Clima em Mudança: Impactos das Alterações Climáticas na Saúde Humana numa Região Vulnerável do Sul da Europa, RECIMA21 - Rev. Científica Multidiscip, (2023); 
+Andreucci M.B., Loder A., Brown M., Brajkovic J., Exploring challenges and opportunities of biophilic urban design: evidence from research and experimentation, Sustain. Times, 13, (2021); 
+Aram F., Garcia E.H., Solgi E., Mansournia S., Urban green space cooling effect in cities, Heliyon, 5, 4, (2019); 
+Aram F., Higueras Garcia E., Solgi E., Mansournia S., Urban green space cooling effect in cities, Heliyon, 5, (2019); 
+Aram F., Shahab S., Solgi E., Editorial: impacts of urban green spaces on environmental perceptions and social life, Front. Environ. Sci., 10, (2022); 
+Arunab K.S., Mathew A., Quantifying urban heat island and pollutant nexus: a novel geospatial approach, Sustain. Cities Soc., 101, (2024); 
+Astell-Burt T., Feng X., Mavoa S., Badland H.M., Giles-Corti B., Do low-income neighbourhoods have the least green space? A cross-sectional study of Australia's most populous cities, BMC Public Health, 14, (2014); 
+Basara J.B., Hall Jr P., Schroeder A.J., Illston B.G., Nemunaitis K.L., Diurnal cycle of the Oklahoma City urban heat island, J. Geophys. Res., 113, (2008); 
+Berisha A., Solar and human activity impact on high and low land river flows, Civ. Eng. J., 9, 7, (2023); 
+Bernard J., Musy M., Calmet I., Bocher E., Keravec P., Urban heat island temporal and spatial variations: empirical modeling from geographical and meteorological data, Build. Environ., 125, pp. 423-438, (2017); 
+Brenner A.-K., Mocca E., Friesenecker M., Vienna's urban green space planning, Vienna: Still a Just City?, pp. 117-130, (2021); 
+Cai Z., Han G., Chen M., Do water bodies play an important role in the relationship between urban form and land surface temperature?, Sustain. Cities Soc., 39, pp. 487-498, (2018); 
+Camilloni I., Barrucand M., Temporal variability of the Buenos Aires, Argentina, urban heat island, Theor. Appl. Climatol., 107, pp. 47-58, (2012); 
+Carlson T.N., Gillies R.R., Schmugge T.J., An interpretation of methodologies for indirect measurement of soil water content, Agric. For. Meteorol., 77, pp. 191-205, (1995); 
+Cetin M., The effect of urban planning on urban formations determining bioclimatic comfort area's effect using satellitia imagines on air quality: a case study of Bursa city, Air Qual. Atmos. Health, 12, pp. 1237-1249, (2019); 
+Chen A., Zhao X., Yao L., Chen L., Application of a new integrated landscape index to predict potential urban heat islands, Ecol. Indic., 69, pp. 828-835, (2016); 
+Chen X.H., Tee K., Elnahass M., Ahmed R., Assessing the environmental impacts of renewable energy sources: a case study on air pollution and carbon emissions in China, J. Environ. Manag., 345, (2023); 
+Chiesura A., The role of urban parks for the sustainable city, Landsc. Urban Plann., 68, pp. 129-138, (2004); 
+Cichowicz R., Bochenek A.D., Assessing the effects of urban heat islands and air pollution on human quality of life, Anthropocene, (2024); 
+Colding J., Lundberg J., Folke C., Incorporating green-area user groups in urban ecosystem management, Ambio, 35, pp. 237-244, (2006); 
+Dang T.T., Oanh T.T.K., Thanh H.L., Nguyen T.N., Impacts of foreign direct investment on economic development: does institutional quality matter? Econ, Sociol. J., 7, 6, (2023); 
+Dimoudi A., Nikolopoulou M., Vegetation in the urban environment: microclimatic analysis and benefits, Energy Build., 35, 1, pp. 69-76, (2003); 
+Doick K.J., Hutchings T.R., Lawrence V., Keeping London a cool place to Be: the role of greenspace, Trees, People and the Build Environment II Conference, pp. 85-95, (2014); 
+Eckelman M.J., Sherman J., Environmental impacts of the U.S. health care system and effects on public health, PLoS One, 11, (2016); 
+Air Quality in Europe – 2019 Report (No. 10/2019), (2019); 
+Commission Staff Working Document. Guidance on a Strategic Framework for Further Supporting the Deployment of EU-Level Green and Blue Infrastructure, (2019); 
+Falah N., Karimi A., Harandi A.T., Urban growth modeling using cellular automata model and AHP (case study: qazvin city), Model. Earth Syst. Environ., 6, pp. 235-248, (2020); 
+Farinha-Marques P., Alves P.C., Fernandes C.O., Guilherme F., Goncalves C., Revisão do Plano Diretor Municipal do Porto - Suporte Biofísico e Ambiente, Estrutura Ecológica e Biodiversidade (Relatório de Caracterização e Diagnóstico), (2018); 
+Farinha-Marques P., Fernandes C., Lameiras J., Leal I., Silva S., Guilherme F., Morfologia e Biodiversidade nos Espaços Verdes da Cidade do Porto, Caderno 1 - Seleção das áreas de estudo, CIBIO-UP, Porto. 2a edição revista e aumentada, (2014); 
+Fonseca F., Paschoalino M., Silva L., Health and well-being benefits of outdoor and indoor vertical greening systems: a review, Sustain. Times, 15, (2023); 
+Giles-Corti B., Lowe M., Arundel J., Achieving the SDGs: evaluating indicators to be used to benchmark and monitor progress towards creating healthy and sustainable cities, Health Pol., 124, pp. 581-590, (2020); 
+Gomes J., Teixeira I., Geomorfologia, Geografia Do Porto. Book Cover, pp. 14-25, (2020); 
+Graca M., Alves P., Goncalves J., Nowak D.J., Hoehn R., Farinha-Marques P., Cunha M., Assessing how green space types affect ecosystem services delivery in Porto, Portugal, Landsc. Urban Plann., 170, pp. 195-208, (2018); 
+Hami A., Abdi B., Zarehaghi D., Maulan S.B., Assessing the thermal comfort effects of green spaces: a systematic review of methods, parameters, and plants' attributes, Sustain. Cities Soc., 49, (2019); 
+Hathway E.A., Sharples S., The interaction of rivers and urban form in mitigating the Urban Heat Island effect: a UK case study, Build. Environ., 58, pp. 14-22, (2012); 
+Hidalgo-Garcia D., Arco-Diaz J., Spatiotemporal analysis of the surface urban heat island (SUHI), air pollution and disease pattern: an applied study on the city of Granada (Spain), Environ. Sci. Pollut. Res., 30, pp. 57617-57637, (2023); 
+Hoffimann E., Barros H., Ribeiro A.I., Socioeconomic inequalities in green space quality and Accessibility—evidence from a Southern European city, Int. J. Environ. Res. Publ. Health, (2017); 
+Hsu A., Sheriff G., Chakraborty T., Manya D., Disproportionate exposure to urban heat island intensity across major US cities, Nat. Commun., 12, (2021); 
+Hu Y., Dai Z., Guldmann J.M., Modeling the impact of 2D/3D urban indicators on the urban heat island over different seasons: a boosted regression tree approach, J. Environ. Manag., 266, (2020); 
+Humphries C.J., Sutton D.A., Guia FAPAS – Árvores de Portugal e Europa [Guide FAPAS – Trees of Portugal and Europe], (2005); 
+Censos 2021, (2021); 
+Jennings V., Baptiste A.K., Osborne Jelks N., Skeete R., Urban green space and the pursuit of health equity in parts of the United States, Int. J. Environ. Res. Publ. Health, 14, (2017); 
+Jin M., Shepherd J.M., Zheng W., Urban surface temperature reduction via the urban aerosol direct effect: a remote sensing and wrf model sensitivity study, Adv. Meteorol., 2010, pp. 1-14, (2010); 
+Kabisch N., Frantzeskaki N., Pauleit S., Naumann S., Davis M., Artmann M., Haase D., Knapp S., Korn H., Stadler J., Zaunberger K., Bonn A., Nature-based solutions to climate change mitigation and adaptation in urban areas: perspectives on indicators, knowledge gaps, barriers, and opportunities for action, Ecol. Soc., 21, (2016); 
+Kabisch N., Strohbach M., Haase D., Kronenberg J., Urban green space availability in European cities, Ecol. Indic., 70, pp. 586-596, (2016); 
+Ke X., Men H., Zhou T., Li Z., Zhu F., Variance of the impact of urban green space on the urban heat island effect among different urban functional zones: a case study in Wuhan, Urban For. Urban Green., 62, (2021); 
+Kelly F.J., Fussell J.C., Air pollution and public health: emerging hazards and improved understanding of risk, Environ. Geochem. Health, 37, pp. 631-649, (2015); 
+Kim S.W., Brown R.D., Urban heat island (UHI) intensity and magnitude estimations: a systematic literature review, Sci. Total Environ., 779, (2021); 
+Lencastre M.P.A., Vidal D.G., Lopes H.S., Curado M.J., Biophilia in pieces: critical approach of a general concept, Environ. Soc. Psychol., 8, (2023); 
+Li H., Meier F., Lee X., Chakraborty T., Liu J., Schaap M., Sodoudi S., Interaction between urban heat island and urban pollution island during summer in Berlin, Sci. Total Environ., 636, pp. 818-828, (2018); 
+Livesley S.J., McPherson E.G., Calfapietra C., The urban forest and ecosystem services: impacts on urban water, heat, and pollution cycles at the tree, street, and city scale, J. Environ. Qual., 45, pp. 119-124, (2016); 
+Lo S.T., Chan E.Y., Chan G.W., Murray V., Abrahams J., Ardalan A., Kayano R., Yau J.W., Health emergency and disaster risk management (Health-EDRM): developing the research field within the Sendai framework paradigm, Int. J. Disaster Risk Sci., 8, pp. 145-149, (2017); 
+Lopes H., Remoaldo P., Ribeiro V., Martin-Vide J., The Impacts of Climate Change on Human Well-Being in the Municipality of Porto—An Analysis Based on Remote Sensing, pp. 135-172, (2023); 
+Lopes H.S., Remoaldo P.C., Ribeiro V., Martin-Vide J., Perceptions of human thermal comfort in an urban tourism destination – a case study of Porto (Portugal), Build. Environ., 205, (2021); 
+Lopes H.S., Remoaldo P.C., Ribeiro V., Martin-Vide J., Pathways for adapting tourism to climate change in an urban destination – evidences based on thermal conditions for the Porto Metropolitan Area (Portugal), J. Environ. Manag., 315, (2022); 
+Lopes H.S., Remoaldo P.C., Ribeiro V., Martin-Vide J., A comprehensive methodology for assessing outdoor thermal comfort in touristic city of Porto (Portugal), Urban Clim., 45, (2022); 
+Lowry W.P., Empirical estimation of urban effects on climate: a problem analysis, J. Appl. Meteorol., 16, pp. 129-135, (1977); 
+McDonald R.I., Aronson M.F.J., Beatley T., Beller E., Bazo M., Grossinger R., Jessup K., Mansur A.V., Puppim de Oliveira J.A., Panlasigui S., Burg J., Pevzner N., Shanahan D., Stoneburner L., Rudd A., Spotswood E., Denser and greener cities: green interventions to achieve both urban density and nature, People and Nature, 5, 1, pp. 84-102, (2023); 
+MacKerron G., Mourato S., Life satisfaction and air quality in London, Ecol. Econ., 68, pp. 1441-1453, (2009); 
+Martin Y., Paneque P., Moving from adaptation capacities to implementing adaptation to extreme heat events in urban areas of the European Union: introducing the U-ADAPT! research approach, J. Environ. Manag., 310, (2022); 
+Meadowcroft J., What about the politics? Sustainable development, transition management, and long term energy transitions, Policy Sci., 42, pp. 323-340, (2009); 
+Mears M., Brindley P., Maheswaran R., Jorgensen A., Understanding the socioeconomic equity of publicly accessible greenspace distribution: the example of Sheffield, UK, Geoforum, 103, pp. 126-137, (2019); 
+Monteiro A., O clima urbano do Porto. Contribuição para a definição das estratégias de planeamento e ordenamento do território. Tese de Doutoramento em Geografia, (1997); 
+Monteiro A., Madureira H., Fonseca L., Velho S., Revisão do Plano Diretor Municipal do Porto - Suporte Biofísico e Ambiente, Clima e Ambiente Urbano (Relatório de Caracterização e Diagnóstico), (2018); 
+Morabito M., Crisci A., Gioli B., Gualtieri G., Toscano P., Di Stefano V., Orlandini S., Gensini G.F., Urban-hazard risk analysis: mapping of heat-related risks in the elderly in major Italian cities, PLoS One, 10, (2015); 
+Naboni E., Natanian J., Brizzi G., Florio P., Chokhachian A., Galanos T., Rastogi P., A digital workflow to quantify regenerative urban design in the context of a changing climate, Renew. Sustain. Energy Rev., 113, (2019); 
+Narimani N., Karimi A., Brown R.D., Effects of street orientation and tree species thermal comfort within urban canyons in a hot, dry climate, Ecol. Inform., 69, (2022); 
+Norton B.A., Coutts A.M., Livesley S.J., Harris R.J., Hunter A.M., Williams N.S., Planning for cooler cities: a framework to prioritise green infrastructure to mitigate high temperatures in urban landscapes, Landsc. Urban Plann., 134, pp. 127-138, (2015); 
+Oke T.R., The energetic basis of the urban heat island, Q. J. R. Meteorol. Soc., 108, pp. 1-24, (1982); 
+Oke T.R., The surface energy budgets of urban areas, American Meteorological Society, pp. 1-52, (1987); 
+Oke T.R., Mills G., Christen A., Voogt J.A., Urban Climates, (2017); 
+Oliveira A., Lopes A., Correia E., Niza S., Soares A., Heatwaves and summer urban heat islands: a daily cycle approach to unveil the urban thermal signal changes in Lisbon, Portugal. Atmosphere, 12, 3, (2021); 
+Oliveira G.M., Vidal D.G., Ferraz M.P., Urban lifestyles and consumption patterns, Sustainable Cities and Communities. Encyclopedia of the UN Sustainable Development Goals, pp. 851-860, (2020); 
+Oliveira S., Andrade H., Vaz T., The cooling effect of green spaces as a contribution to the mitigation of urban heat: a case study in Lisbon, Build. Environ., 46, pp. 2186-2194, (2011); 
+Parastatidis D., Mitraka Z., Chrysoulakis N., Abrams M., Online global land surface temperature estimation from landsat, Remote Sens., 9, (2017); 
+Pauleit S., Breuste J.H., Land use and surface cover as urban ecological indicators, Urban Ecology: Patterns, Processes, and Applications, pp. 19-30, (2011); 
+Municipality of Porto reinforces commitment to achieving carbon neutrality by 2030, (2024); 
+Santamouris M., Analyzing the heat island magnitude and characteristics in one hundred Asian and Australian cities and regions, Sci. Total Environ., 512-513, pp. 582-598, (2015); 
+Semenzato P., Bortolini L., Urban heat island mitigation and urban green spaces: testing a model in the city of padova (Italy), Land, 12, (2023); 
+Senanayake I.P., Welivitiya W.D.D.P., Nadeeka P.M., Urban green spaces analysis for development planning in Colombo, Sri Lanka, utilising THEOS satellite imagery - a remote sensing and GIS approach, Urban For. Urban Green., 12, pp. 307-314, (2013); 
+Shafizadeh-Moghadam H., Weng Q., Liu H., Valavi R., Modeling the spatial variation of urban land surface temperature in relation to environmental and anthropogenic factors: a case study of Tehran, Iran, GIScience Remote Sens., 57, pp. 483-496, (2020); 
+Shih W.Y., Socio-ecological inequality in heat: the role of green infrastructure in a subtropical city context, Landsc. Urban Plann., 226, (2022); 
+Silva L.T., Mendes J.F.G., City Noise-Air: an environmental quality index for cities, Sustain. Cities Soc., 4, pp. 1-11, (2012); 
+Silva L.T., Environmental quality health index for cities, Hab, Intern, 45, P1, pp. 29-35, (2015); 
+Song Z., Li R., Qiu R., Liu S., Tan C., Li Q., Ge W., Han X., Tang X., Shi W., Song L., Yu W., Yang H., Ma M., Global land surface temperature influenced by vegetation cover and PM2.5 from 2001 to 2016, Remote Sens., 10, (2018); 
+Taha H., Urban climates and heat islands: albedo, evapotranspiration, and anthropogenic heat, Energy Build., 25, pp. 99-103, (1997); 
+Tam B.Y., Gough W.A., Mohsin T., The impact of urbanisation and the urban heat island effect on day to day temperature variation, Urban Clim., 12, pp. 1-10, (2015); 
+Tara K., Singh S., Kumar R., Green banking for environmental management: a paradigm shift, Curr. World Environ., 10, pp. 1029-1038, (2015); 
+Tomlinson C.J., Chapman L., Thornes J.E., Baker C.J., Including the urban heat island in spatial heat health risk assessment strategies: a case study for Birmingham, UK, Int. J. Health Geogr., 10, (2011); 
+Tzoulas K., Korpela K., Venn S., Yli-Pelkonen V., Kazmierczak A., Niemela J., James P., Promoting ecosystem and human health in urban areas using Green Infrastructure: a literature review, Landsc. Urban Plann., (2007); 
+Upmanis H., Eliasson I., Lindqvist S., The influence of green areas on nocturnal temperatures in a high latitude city (Goteborg, Sweden), Int. J. Climatol., 18, pp. 681-700, (1998); 
+van Oorschot J., Slootweg M., Remme R.P., Optimizing green and gray infrastructure planning for sustainable urban development, npj Urban Sustain, 4, (2024); 
+Vidal D.G., Dias R.C., Teixeira C.P., Fernandes C.O., Filho W.L., Barros N., Maia R.L., Clustering public urban green spaces through ecosystem services potential: a typology proposal for place-based interventions, Environ. Sci. Pol., 132, pp. 262-272, (2022); 
+Vidal D.G., Fernandes C.O., Viterbo L.M.F., Vilaca H., Barros N., Maia R.L., Combining an evaluation grid application to assess ecosystem services of urban green spaces and a socioeconomic spatial analysis, Int. J. Sustain. Dev. World Ecol., 28, pp. 291-302, (2021); 
+Vidal D.G., Maia R.L., Oliveira G.M., Pontes M., Barreira E., Cities challenges in the contemporary societies: urban sustainability and environmental issues, Sociol. LINE, Rev. da Assoc. Port. Sociol., 20, pp. 119-138, (2019); 
+Vidal D.G., Oliveira G.M., Pontes M., Maia R.L., Ferraz M.P., The influence of social and economic environment on health, One Health, pp. 205-229, (2022); 
+Weng Q., Thermal infrared remote sensing for urban climate and environmental studies: methods, applications, and trends, ISPRS J. Photogramm. Remote Sens., 64, pp. 335-344, (2009); 
+Wisner B., Vulnerability as concept, model, metric, and tool, Oxford Research Encyclopedia of Natural Hazard Science, pp. 1-51, (2016); 
+Europe W.R. O.F., Urban Planning, Environment and Health: from Evidence to Policy Action, (2010); 
+Wu Z., Zhang Y., Water bodies' cooling effects on urban land daytime surface temperature: ecosystem service reducing heat island effect, Sustain. Times, 11, (2019); 
+Yang X., Zhao C., Zhou L., Wang Y., Liu X., Distinct impact of different types of aerosols on surface solar radiation in China: variation of Aerosol Radiative Effect, J. Geophys. Res. Atmospheres, 121, pp. 6459-6471, (2016); 
+Zhu D., Zhou X., Cheng W., Water effects on urban heat islands in summer using WRF-UCM with gridded urban canopy parameters — a case study of Wuhan, Build. Environ., 225, (2022); 
+Ziter C.D., Pedersen E.J., Kucharik C.J., Turner M.G., Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer, Proc. Natl. Acad. Sci. U.S.A., 116, 15, pp. 7575-7580, (2019)
+CORRESPONDENCE ADDRESS: H.S. Lopes; Lab2PT – Landscape, Heritage and Territory Laboratory/IN2PAST/Department of Geography /ICS, University of Minho, Guimarães, Portugal; email: helderlopes@geografia.uminho.pt
+PUBLISHER: Academic Press
+ISSN: 03014797
+CODEN: JEVMA
+PUBMED ID: 39921953
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: J. Environ. Manage.
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Final
+OPEN ACCESS: All Open Access; Green Open Access; Hybrid Gold Open Access
+SOURCE: Scopus
+
+Martins A., Lameira G., Fernandes A.S., Garcia Ramos R.J.
+AUTHOR FULL NAMES: Martins, Ana (59940563400); Lameira, Gisela (57204472928); Fernandes, Ana Silva (57196465737); Garcia Ramos, Rui Jorge (60054998300)
+59940563400; 57204472928; 57196465737; 60054998300
+TAKE THE HEAT: ADAPTING MODERN PUBLIC SPACE TO ACCOMMODATE OLDER ADULTS’ NEEDS
+(2024) 18th International Docomomo Conference and Students Workshop: Modern Futures. Sustainable Development and Cultural Diversity, pp. 543 - 549, Cited 0 times.
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-105013682330&partnerID=40&md5=2be59e06f07654dd64c7d0dbe1b2a9fb
+
+AFFILIATIONS: Faculty of Architecture, University of Porto, Portugal
+ABSTRACT: How can the parameters of public space influence the lives of the most vulnerable populations and promote sustainable ageing? Urban overheating requires a multi-layered understanding of climate change and its impact on cities’ physical, ecological, social, and economic structures. This concern is at the heart of the ongoing multidisciplinary research project “Climate Adaptation for Older People Living in Vulnerable Urban Areas” (CAOP). Considering that the built environment is prone to disruptions brought by urban heat islands (UHI), this paper argues that while most spatial and social structures may experience these phenomena, they primarily affect the most vulnerable and thus, the design that takes their needs into account may produce a more inclusive, resilient, and adapted built environment. Therefore, the authors propose to analyse one of CAOP’s case studies - the São Roque da Lameira neighbourhood in Porto, Portugal - as the laboratory to discuss the renovation and retrofitting measures of public spaces inspired by modern principles with a view to responding to present and future demands of the health, comfort, and well-being of the most vulnerable. The paper discusses the methodology generated within CAOP’s research to identify morphological units with specific spatial characteristics. In parallel, the proposed process analyses the relationship between the spatial configuration and microclimate of urban spaces and community perceptions (through urban ethnography), thus crossing tangible and intangible dimensions to establish a new typo-morphological classification of a heat-prone neighbourhood. Due to their extensive green areas, this paper argues that such modern public spaces carry great potential to be adapted to creating age-friendly spaces, which could be enhanced through a comprehensive framework tool for multidisciplinary assessment. This tool will contribute to urban design research by highlighting principles to support sustainable urban strategies to prepare for change. © 2024 Docomomo International, Ediciones ARQ. All Rights Reserved.
+INDEX KEYWORDS: Mathematical morphology; Morphology; Structures (built objects); Sustainable development; Urban planning; Built environment; Ecological structure; Economic structure; Multi-disciplinary research; Multi-layered; Neighbourhood; Older adults; Physical structures; Public space; Social structure; Climate change
+FUNDING DETAILS: Agnès Patuano y João Cortesão
+FUNDING DETAILS: Scientific Employment Stimulus programme
+FUNDING DETAILS: Teodora Figueiredo
+FUNDING DETAILS: CAOP
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT, UIDB/00145/2020, PTDC/GESURB/2038/2021
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT
+FUNDING TEXT 1: This article was developed with the support of CEAU-FAUP and funded by the Foundation for Science and Technology (FCT, Lisbon, Portugal) under the project UIDB/00145/2020 and the research project PTDC/GESURB/2038/2021 (CAOP). Ana Martins has a research scholarship funded by CAOP. Gisela Lameira research is also funded by FCT through the Scientific Employment Stimulus programme. We would like to thank all the researchers on the CAOP project team for sharing information and discussing the data that led to this article: Fernando Brand\u00E3o Alves (Principal investigator), El\u00EDsio Costa (CO-Principal investigator), Ana Bastos, Anabela Ribeiro, Cec\u00EDlia Rocha, Franklin Gaspar, Helena Corvacho, Lara Bonfim, Lu\u00EDsa Batista, Lu\u00EDs Mid\u00E3o, Marta Almada, Paulo Concei\u00E7\u00E3o, Pedro Rocha, Sara Cruz, Teodora Figueiredo; Agn\u00E8s Patuano y Jo\u00E3o Cortes\u00E3o (consultants).
+REFERENCES: Tam Benita Y., Gough William A., Mohsin Tanzina, The impact of urbanization and the urban heat island effect on day to day temperature variation, Urban Climate, 12, pp. 1-10, (2015); 
+Baldwin Claudia, Matthews Tony, Byrne Jason, Planning for Older People in a Rapidly Warming and Ageing World: The Role of Urban Greening, Urban Policy and Research, 38, 3, pp. 199-212, (2020); 
+Monteiro Ana, Carvalho Vania, Oliveira Teresa, Sousa Carlos, Excess mortality and morbidity during the July 2006 heat wave in Porto, Portugal, International Journal of Biometeorology, 57, 1, pp. 155-167, (2013); 
+Harper Sarah, The Implications of Climate Change for the Health of Older Adults, Journal of Population Ageing, 16, 3, pp. 565-568, (2023); 
+Figueiredo Teodora, Midao Luis, Rocha Pedro, Cruz Sara, Lameira Gisela, Conceicao Paulo, Ramos Rui J. G., Batista Luisa, Corvacho Helena, Almada Marta, Martins Ana, Rocha Cecilia, Ribeiro Anabela, Alves Fernando, Costa Elisio, The interplay between climate change and ageing: A systematic review of health indicators, PLoS One, 19, 4, (2024); 
+Lameira Gisela, Rocha Luciana, Mapping Public Housing. Guide to specific terminology in state-subsidized residential architecture in Portugal [1910-1974], (2019); 
+Barber Daniel A., Modern Architecture and Climate: Design before Air Conditioning, (2020); 
+Monteiro Ana, Pinho Paulo, MAP: a methodology for Morphological Analysis and Prescription, Urban Morphology, 25, 1, pp. 57-75, (2021); 
+Hillier Bill, Penn Alan, Hanson Julienne, Grajewski Tadeusz, Xu Jianming, Natural Movement: Or, Configuration and Attraction in Urban Pedestrian Movement, Environment and Planning B: Planning and Design, 20, 1, pp. 29-66, (1993); 
+Eldesoky Ahmed Hazem, Gil Jorge, Pont Meta Berghauser, Combining environmental and social dimensions in the typomorphological study of urban resilience to heat stress, Sustainable Cities and Society, 83, (2022); 
+Ewing Reid, Handy Susan, Measuring the Unmeasurable: Urban Design Qualities Related to Walkability, Journal of Urban Design, 14, 1, pp. 65-84, (2009); 
+Abdeldayem Walid S., Morgan Sherif, Bakr Sawsan, Abdelhamid Ayman, Parameterize walkable urban forms considering perceptual qualities, Journal of Engineering and Applied Science, 70, 1, (2023); 
+Evans James, Jones Phil, The walking interview: Methodology, mobility and place, Applied Geography, 31, 2, pp. 849-858, (2011); 
+Suporte Biofísico e Ambiente. Estrutura Ecológica e Biodiversidade. Relatório de Caracterização e Diagnóstico, revisão do Plano Director Municipal do Porto, (2018)
+EDITORS: Torrent H.
+PUBLISHER: Docomomo
+CONFERENCE NAME: 18th International Docomomo Conference and Students Workshop
+CONFERENCE DATE: 10 December 2024 through 14 December 2024
+CONFERENCE LOCATION: Santiago
+CONFERENCE CODE: 210951
+ISBN: 978-956620422-0
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Int. Docomomo Conf. Stud. Workshop: Modern Futures. Sustain. Dev. Cult. Divers.
+DOCUMENT TYPE: Conference paper
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Silva C., Santos T., Tenedório J.A.
+AUTHOR FULL NAMES: Silva, Caio (7201387498); Santos, Teresa (7004578676); Tenedório, José Antonio (15077692600)
+7201387498; 7004578676; 15077692600
+Urban vegetation as a strategy to reduce heat island effects in the Mediterranean climate context, Lisbon - Portugal
+(2017) Proceedings of 33rd PLEA International Conference: Design to Thrive, PLEA 2017, 2, pp. 1912 - 1919, Cited 1 times.
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85085935869&partnerID=40&md5=fdf588f2401f10f3115106f7a3b3b85d
+
+AFFILIATIONS: Faculty of Architecture and Urbanism, University of Brasília, Brazil; Centre of Social Sciences (CICS.NOVA), Faculty of Social Sciences and Humanities (FCSH/NOVA), Lisbon, Portugal
+ABSTRACT: The use of trees in cities is an important strategy for beauty and health in the urban context. The shading strategy provoked by the trees, in turn, promotes besides the beauty, thermal gains important for the increase of the sensation of comfort of the user, and the quality of the air of the city. In the city of Lisbon, an important avenue - Republic Avenue will undergo urban intervention, with an increase in the area of afforestation and expansion of mobility corridors (bike path and pedestrian sidewalks). In this sense, the objective of this article is to evaluate the thermal gain of the increase of afforestation along the Republic avenue. For this, the research method uses the ENVI-met microclimatic modeling software, through the tool it is possible to compare the current situation of the road with the urban afforestation increment project - where double the number of trees in the avenue. The results show that the intervention in the avenue provided an increase in the level of comfort by reducing the PMV index and reducing the air temperature in addition to increasing the relative humidity rate of the air. The article concludes that other places around Republic Avenue were also benefited by the reduction of air temperature values and increase of humidity. The research proves that the alteration of the urban design of a road can positively influence the comfort of the surroundings. With the new avenue project there was a reduction of up to 3 degrees celcius in the afternoon hours. There was an increase in humidity from 50 to 70% in the morning and from 40 to 50% in the afternoon. This article show that the use of trees in this climatic type creates more comfortable areas and mitigating the negative effects of the urban heat island. Copyright © NCEUB 2017.
+AUTHOR KEYWORDS: Envi-met; Greenroof; Simulation; Urban climate
+INDEX KEYWORDS: Atmospheric temperature; Reforestation; Roads and streets; Urban planning; Current situation; Heat island effect; Mediterranean climates; Modeling softwares; Number of trees; research methods; Urban heat island; Urban vegetation; Highway planning
+REFERENCES: Conry P., Sharna A., Potosnak M., Chicago's heat island and climate change: Briding the scales via dynamical downscaling, Journal of Applied Meteorology and Climatology, 54, pp. 1430-1448, (2015); 
+Razzaghmanesh M., Beecham S., Salemi T., The role of green roofs in mitigating Urban Heat Island effects in the metropolitan area of Adelaide, South Australia in Urban Forestry and Urban Greening, 15, pp. 89-102, (2016); 
+Santos T., Silva C., Tenedorio J., Modelling urban thermal comfort: Evaluating the impact of the urban requalification project of Praça Duque de Saldanha and Avenida da República in Lisbon in GISTAM, 3 International Conference on Geographical Information Systemns Theory, Applications and Management, (2017); 
+Aguas M.P.N., Conforto Térmico: Métodos Instrumentais em Energia e Ambiente, (2001); 
+Bittencourt L., Candico, Introdução À Ventilação Natural. 3ª Edição, (2008); 
+Fanger P.O., Toftum J., Extension of the PMV model to non-air-conditioned buildings in warm climates, Energy and Buildings, 34, pp. 533-536, (2002); 
+Hirashima S.O., Calibração do Índice de Conforto Térmico Temperatura Fisiológica Equivalente (PET) Para Espaços Abertos do Município de Belo Horizonte, MG (Dissertação de Mestrado), (2010); 
+Costa F.S., Veja Como Lisboa Vai Mudar, (2015)
+EDITORS: Brotas L., Roaf S., Nicol F.
+PUBLISHER: NCEUB 2017 - Network for Comfort and Energy Use in Buildings
+SPONSORS: AES Solar; Bennetts Associates; Historic Environment Scotland; VELUX
+CONFERENCE NAME: 33rd International on Passive and Low Energy Architecture Conference: Design to Thrive, PLEA 2017
+CONFERENCE DATE: 2 July 2017 through 5 July 2017
+CONFERENCE LOCATION: Edinburgh
+CONFERENCE CODE: 159932
+ISBN: 978-099289575-4
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Proc. PLEA Int. Conf.: Des. Thrive, PLEA
+DOCUMENT TYPE: Conference paper
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Pinho O.S., Manso Orgaz M.D.
+AUTHOR FULL NAMES: Pinho, O.S. (6602199449); Manso Orgaz, M.D. (6508019200)
+6602199449; 6508019200
+The urban heat island in a small city in coastal Portugal
+(2000) International Journal of Biometeorology, 44 (4), pp. 198 - 203, Cited 49 times.
+DOI: 10.1007/s004840000063
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-0034320273&doi=10.1007%2Fs004840000063&partnerID=40&md5=c2cfe1b4b7a534081f8d19daef43de32
+
+AFFILIATIONS: Department of Physics, University of Aveiro, Aveiro, Portugal
+ABSTRACT: This project arose from the need to study the phenomenon of the urban heat island, since only by recognising this phenomenon can we moderate it to improve the human and urban environments. Not only big cities develop urban heat islands. This study detected the presence and recorded the characteristics of an urban heat island in the small coastal city of Aveiro, Portugal. The study was developed through the scheduled measurements of air temperature and the analysis of the geographical, meteorological and urban conditions. The form and intensity of Aveiro's heat island are a response to the interaction of three principal factors: the urban morphology (the hottest zones in the city are those with the tallest and the highest density of buildings, without green spaces and with intense generation of heat from traffic, commerce and services); the meteorological conditions (the intensity of the island is at its maximum when the sky is totally clear and there is no wind, and at its minimum in those situations when there is atmospheric instability, such as wind, cloud and precipitation); and the proximity of the coastal lagoon (which borders the city to the west and northwest and moderates seasonal temperatures. The urban heat island influences the comfort and health of its inhabitants, thus urban planning is very important in the moderation and prevention of this phenomenon.
+AUTHOR KEYWORDS: Aveiro (Portugal); Coastal city; Meteorology; Urban heat island
+INDEX KEYWORDS: Air Movements; Climate; Heat; Humans; Portugal; Public Health; Urban Population; air; article; climate; heat; human; Portugal; public health; urban population
+REFERENCES: Alcoforado M.J., O clima da região de Lisboa, Vento, Insolação e Temperature, (1988); 
+Bristow R.S., Mullens J.B., Environmental geography education: Urban heat islands, Geography and Regional Planning, (1995); 
+Driscoll D.M., Human Health - Handbook of Applied Meteorology, pp. 778-814, (1985); 
+Gomez, Lopez A., El clima de las ciudades, Abor 474, 121, pp. 13-32, (1985); 
+Gomez, Lopez A., Garcia F.F., Ilera F.A., Vide J.M., Cuadrate J.M., Clima de Las Ciudades Españolas, pp. 16-95, (1993); 
+Hidore J.J., Oliver J.E., Climatology - An Atmospheric Science, pp. 41-248, (1993); 
+Ludwig J.A., Raynolds J.F., Statistical Ecology - A Primer on Methods and Computing, pp. 159-202, (1988); 
+Myer W.B., Urban heat islands and urban health: Early American perspective, Prof Geog, 43, pp. 38-48, (1991); 
+Yamashita S., Detailed structure of heat island phenomena from moving observations from electric tram-cars in metropolitan Tokyo, Atmos Environ, 30, pp. 429-435, (1996)
+CORRESPONDENCE ADDRESS: M.D. Manso Orgaz; Department of Physics, University of Aveiro, Aveiro, Portugal; email: Mariola@fis.ua.pt
+PUBLISHER: Springer New York
+ISSN: 00207128
+CODEN: IJBMA
+PUBMED ID: 11131292
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Int. J. Biometeorol.
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Oliveira A., Lopes A., Correia E., Niza S., Soares A.
+AUTHOR FULL NAMES: Oliveira, Ana (57217075921); Lopes, António (55951850000); Correia, Ezequiel (7003418813); Niza, Samuel (12646436400); Soares, Amílcar (7102762372)
+57217075921; 55951850000; 7003418813; 12646436400; 7102762372
+An urban climate-based empirical model to predict present and future patterns of the Urban Thermal Signal
+(2021) Science of the Total Environment, 790, art. no. 147710, Cited 16 times.
+DOI: 10.1016/j.scitotenv.2021.147710
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85107421071&doi=10.1016%2Fj.scitotenv.2021.147710&partnerID=40&md5=fef2fec5994577223b15fda3dc59cb62
+
+AFFILIATIONS: IN+ Center for Innovation, Technology and Policy Research, Instituto Superior Técnico, Universidade de Lisboa, Portugal; Centro de Estudos Geográficos, IGOT - Instituto de Geografia e Ordenamento do Território, Universidade de Lisboa, Portugal; CERENA, Instituto Superior Técnico, Universidade de Lisboa, Portugal
+ABSTRACT: Air temperature is a key aspect of urban environmental health, especially considering population and climate change prospects. While the urban heat island (UHI) effect may aggravate thermal exposure, city-level UHI regression studies are generally restricted to temporal-aggregated intensities (e.g., seasonal), as a function of time-fixed factors (e.g., urban density). Hence, such approaches do not disclose daily urban-rural air temperature changes, such as during heatwaves (HW). Here, summer data from Lisbon's air temperature urban network (June to September 2005–2014), is used to develop a linear mixed-effects model (LMM) to predict the daily median and maximum Urban Thermal Signal (UTS) intensities, as a response to the interactions between the time-varying background weather variables (i.e., the regional/non-urban air temperature, 2-hours air temperature change, and wind speed), and time-fixed urban and geographic factors (local climate zones and directional topographic exposure). Results show that, in Lisbon, greatest temperatures and UTS intensities are found in ‘Compact’ areas of the city are proportional to the background air temperature change. In leeward locations, the UTS can be enhanced by the topographic shelter effect, depending on wind speed – i.e., as wind speed augments, the UTS intensity increases in leeward sites, even where sparsely built. The UTS response to a future urban densification scenario, considering climate change HW conditions (RCP8.5, 2081–2100 period), was also assessed, its results showing an UTS increase of circa 1.0 °C, in critical areas of the city, despite their upwind location. This LMM empirical approach provides a straightforward tool for local authorities to: (i) identify the short-term critical areas of the city, to prioritise public health measures, especially during HW events; and (ii) test the urban thermal performance, in response to climate change and urban planning scenarios. While the model coefficient estimates are case-specific, the approach can be efficiently replicated in other locations with similar biogeographic conditions. © 2021 The Authors
+AUTHOR KEYWORDS: Heatwaves; Linear-mixed models; Local climate zones; Urban climate change adaptation; Urban health; Urban Heat Island
+INDEX KEYWORDS: Cities; Climate Change; Hot Temperature; Humans; Temperature; Weather; Lisboa [Portugal]; Lisbon; Portugal; Climate change; Climate models; Health; Location; Urban growth; Wind; Air temperature; Air temperature changes; Heat waves; Linear mixed models; Local climate zone; Signal intensities; Thermal signals; Urban climate change adaptation; Urban health; Urban heat island; biogeography; climate change; climate modeling; climate prediction; empirical analysis; future prospect; heat island; heat wave; numerical model; regional climate; temperature profile; topographic effect; urban climate; weather forecasting; air temperature; article; city planning; climate change; demography; heat wave; public health; summer; urban health; wind speed; city; climate change; heat; human; temperature; weather; Atmospheric temperature
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT, PD/BD/52304/2013
+FUNDING TEXT 1: This work was supported by the “ Fundação para a Ciência e Tecnologia (FCT) – Portugal”, [Ph.D. grant number PD/BD/52304/2013 ]. 
+REFERENCES: Alcoforado M.J., O Clima da Região de Lisboa, Contrastes e Ritmos térmicos, in: Memórias Do Centro de Estudos Geográficos, (1992); 
+Alcoforado M.J., Assessing and modeling the urban climate in Lisbon, Geographical Information and Climatology, (2013); 
+Alcoforado M., Andrade H., Nocturnal urban heat island in Lisbon (Portugal): main features and modelling attempts, Theor. Appl. Climatol., 84, 1-3, pp. 151-159, (2006); 
+Alcoforado M.J., Andrade H., Lopes A., Oliveira S., A ilha de calor de Lisboa. Aquisição de dados e primeiros resultados estatísticos para aplicação ao ordenamento urbano, Geophilia - o Sentir e Os Sentidos Da Geografia, (2007); 
+Alcoforado M.J., Andrade H., Lopes A., Vasconcelos J., Application of climatic guidelines to urban planning, The Example of Lisbon (Portugal). Landsc. Urban Plan, (2009); 
+Alcoforado M.J., Lopes A., Alves E., Canario P., Lisbon Heat Island. Statistical Study (2004-2012). Finisterra 98, pp. 61-80, (2014); 
+Alexander L., Herold N., ClimPACT2 Indices and Software, (2016); 
+Bates D., Linear Mixed Model Implementation in lme4. October, (2007); 
+Bates D., Sarkar D., Bates M.D., Matrix L., The lme4 Package. October, (2007); 
+Bates D., Machler M., Bolker B.M., Walker S.C., Fitting linear mixed-effects models using lme4, J. Stat. Softw., (2015); 
+Beniston M., Stephenson D.B., Christensen O.B., Ferro C.A.T., Frei C., Goyette S., Halsnaes K., Holt T., Jylha K., Koffi B., Palutikof J., Scholl R., Semmler T., Woth K., Future extreme events in European climate: an exploration of regional climate model projections, Clim. Chang., (2007); 
+Chapman L., Assessing topographic exposure, Meteorol. Appl., (2000); 
+Chrysoulakis N., Grimmond S., Feigenwinter C., Lindberg F., Gastellu-Etchegorry J.P., Marconcini M., Mitraka Z., Stagakis S., Crawford B., Olofson F., Landier L., Morrison W., Parlow E., Urban energy exchanges monitoring from space, Sci. Rep., (2018); 
+CML, Plano Municipal de Lisboa, Diário da Republica, 2a Série, no168 de 30 de agosto de 2012, (2012); 
+Correia E., Mapas Climáticos Urbanos - Geometria e densidade urbana atual, (2019); 
+Droste A.M., Heusinkveld B.G., Fenner D., Steeneveld G.J., Assessing the potential and application of crowdsourced urban wind data, Q. J. R. Meteorol. Soc., (2020); 
+Du S., Xiong Z., Wang Y.C., Guo L., Quantifying the multilevel effects of landscape composition and configuration on land surface temperature, Remote Sens. Environ., (2016); 
+EEA, Climate Change, Impacts and Vulnerability in Europe 2012: An Indicator-based Report, (2012); 
+Espirito Santo F., De Lima M.I.P., Ramos A.M., Trigo R.M., Trends in seasonal surface air temperature in mainland Portugal, since 1941, Int. J. Climatol., (2014); 
+Building Height 2012 [WWW Document], (2018); 
+Tree Cover Density [WWW Document], (2018); 
+Imperviousness Density [WWW Document], (2018); 
+Feigenwinter C., Vogt R., Parlow E., Lindberg F., Marconcini M., Frate F.D., Chrysoulakis N., Spatial distribution of sensible and latent heat flux in the City of Basel (Switzerland), IEEE J. Sel. Top. Appl. Earth Obs. Remote Sens., (2018); 
+Founda D., Santamouris M., Synergies between urban heat island and heat waves in Athens (Greece), during an extremely hot summer (2012), Sci. Rep., (2017); 
+Geletic J., Lehnert M., Savic S., Milosevic D., Modelled spatiotemporal variability of outdoor thermal comfort in local climate zones of the city of Brno, Czech Republic, Sci. Total Environ., (2018); 
+Geletic J., Lehnert M., Krc P., Resler J., Krayenhoff E.S., High-resolution modelling of thermal exposure during a hot spell: a case study using PALM-4U in Prague, Czech Republic, Atmosphere, (2021); 
+Gelman A., Hill J., Data Analysis Using Regression and Multilevel/hierarchical Models, Data Analysis Using Regression and Multilevel/Hierarchical Models, (2006); 
+Gelman A., Hill J., Gelman A., Hill J., Causal inference using multilevel models, Data Analysis Using Regression and Multilevel/Hierarchical Models, (2010); 
+Giorgi F., Climate change prediction, Clim. Chang., (2005); 
+Heaviside C., Vardoulakis S., Cai X.M., Attribution of mortality to the urban heat island during heatwaves in the West Midlands, UK, Environ. Heal. A Glob. Access Sci. Source, (2016); 
+Ivajnsic D., Kaligaric M., Ziberna I., Geographically weighted regression of the urban heat island of a small city, Appl. Geogr., (2014); 
+Jiang P., Liu X., Zhu H., Li Y., Features of urban heat Island in mountainous Chongqing from a dense surface monitoring network, Atmosphere, (2019); 
+Koppen W., Grundriss der Klimakunde, (1931); 
+Krivoruchko K., Empirical Bayesian Kriging Implemented in ArcGIS Geostatistical Analyst, (2012); 
+L. A., N. H., ClimPACTv2: Indices and Software. Technical Report of the World Meteorological Organisation Commission for Climatology Expert Team on Sector-specific Climate Indices, (2015); 
+Levermore G.J., Parkinson J.B., An empirical model for the urban heat island intensity for a site in Manchester, Build. Serv. Eng. Res. Technol., (2017); 
+Levermore G., Parkinson J., The urban heat island of London, an empirical model, Build. Serv. Eng. Res. Technol., (2019); 
+Levermore G.J., Parkinson J.B., Laycock P.J., Lindley S., The urban heat island in Manchester 1996-2011, Build. Serv. Eng. Res. Technol., (2015); 
+Leys C., Klein O., Dominicy Y., Ley C., Detecting multivariate outliers: use a robust variant of the Mahalanobis distance, J. Exp. Soc. Psychol., (2018); 
+Li D., Bou-Zeid E., Synergistic interactions between urban heat islands and heat waves: the impact in cities is larger than the sum of its parts, J. Appl. Meteorol. Climatol., (2013); 
+Lopes A., Changes in Lisbon's urban climate as a consequence of urban growth, Wind, Surface UHI and Energy Budget, (2003); 
+Lopes A., Saraiva J., Alcoforado M.J., Urban boundary layer wind speed reduction in summer due to urban growth and environmental consequences in Lisbon, Environ. Model. Softw., (2011); 
+Lopes A., Alves E., Alcoforado M.J., Machete R., Lisbon urban heat island updated: new highlights about the relationships between thermal patterns and wind regimes, Adv. Meteorol., (2013); 
+Lopes A., Fragoso M., Correia E., Contextualização climática (Cap. 3) e Cenarização bioclimática (Cap. 4), in: Plano Metropolitano de Adaptação Às Alterações Climáticas, Volume I - Definição Do Cenário Base de Adaptação Para a AML – Relatório Preliminar, pp. 71-168, (2018); 
+Lopes A., Matias M., Correira E., Oliveira A., Reis C., Identificação das Ilhas de Calor Urbano e simulação para as Áreas Críticas da Cidade de Lisboa, Fase 2 – Simulações microclimáticas de duas áreas críticas (Baixa e Alta de Lisboa): situação atual e projeções para o futuro com modificações no edificado. Lisboa, (2020); 
+Lopes A., Oliveira A., Correia E., Reis C., Identificação das Ilhas de Calor Urbano e simulação para as Áreas Críticas da Cidade de Lisboa, Fase 1 – Caraterização e cartografia das ilhas de calor atuais (+adenda). Lisboa, (2020); 
+Lott J.N., The Quality Control of the Integrated Surface Hourly Database, (2004); 
+Lowry W.P., Empirical estimation of urban effects on climate: a problem analysis, J. Appl. Meteorol., 16, pp. 129-135, (1977); 
+Meier F., Fenner D., Grassmann T., Janicke B., Otto M., Scherer D., Challenges and benefits from crowdsourced atmospheric data for urban climate research using Berlin, Germany, as testbed, ICUC9 - 9th Int. Conf. Urban Clim. jointly with 12th Symp. Urban Environ. Challenges, (2015); 
+Mihalakakou G., Santamouris M., Papanikolaou N., Cartalis C., Tsangrassoulis A., Simulation of the urban heat island phenomenon in Mediterranean climates, Pure Appl. Geophys., (2004); 
+Milosevic D., Savic S., Kresoja M., Luzanin Z., Secerov I., Arsenovic D., Dunjic J., Matzarakis A., Analysis of air temperature dynamics in the “local climate zones” of Novi Sad (Serbia) based on long-term database from an urban meteorological network, Int. J. Biometeorol., (2021); 
+Napoly A., Grassmann T., Meier F., Fenner D., Development and application of a statistically-based quality control for crowdsourced air temperature data, Front. Earth Sci., (2018); 
+Nipen T.N., Seierstad I.A., Lussana C., Kristiansen J., Hov O., Adopting citizen observations in operational weather prediction, Bull. Am. Meteorol. Soc., (2020); 
+Oke T.R., Boundary Layer Climates, (1987); 
+Oke T.R., The urban energy balance, Prog. Phys. Geogr., (1988); 
+Oke T.R., Mills G., Christen A., Voogt J.A., Urban climates, (2017); 
+Oliveira A., Lopes A., Niza S., Local climate zones in five southern European cities: an improved GIS-based classification method based on Copernicus data, Urban Clim., 33, (2020); 
+Oliveira A., Lopes A., Niza S., Local Climate Zones Datasets from Five Southern European Cities: Copernicus Based Classification Maps of Athens, 31, (2020); 
+Oliveira A., Lopes A., Correia E., Niza S., Soares A., Heatwaves and summer urban heat islands: a daily cycle approach to unveil the urban thermal signal changes in Lisbon, Portugal, Atmosphere, 12, (2021); 
+Parente J., Pereira M.G., Amraoui M., Fischer E.M., Heat waves in Portugal: current regime, changes in future climate and impacts on extreme wildfires, Sci. Total Environ., (2018); 
+Parison S., Hendel M., Royon L., A statistical method for quantifying the field effects of urban heat island mitigation techniques, Urban Clim., (2020); 
+Peel M.C., Finlayson B.L., McMahon T.A., Updated world map of the Köppen-Geiger climate classification, Hydrol. Earth Syst. Sci., (2007); 
+R Development Core Team, R, R: A Language and Environment for Statistical Computing, R Foundation for Statistical Computing, (2011); 
+Ramamurthy P., Li D., Bou-Zeid E., High-resolution simulation of heatwave events in New York City, Theor. Appl. Climatol., (2017); 
+Reis C., Lopes A., Correia E., Fragoso M., Local weather types by thermal periods: deepening the knowledge about Lisbon's urban climate, Atmosphere, (2020); 
+Shi Y., Katzschner L., Ng E., Modelling the fine-scale spatiotemporal pattern of urban heat island effect using land use regression approach in a megacity, Sci. Total Environ., (2018); 
+Stewart I.D., Oke T.R., Local climate zones for urban temperature studies, Bull. Am. Meteorol. Soc., (2012); 
+Szymanowski M., Kryza M., Local regression models for spatial interpolation of urban heat island-an example from Wrocław, SW Poland, Theor. Appl. Climatol., (2012); 
+Tan J., Zheng Y., Tang X., Guo C., Li L., Song G., Zhen X., Yuan D., Kalkstein A.J., Li F., Chen H., The urban heat island and its impact on heat waves and human health in Shanghai, Int. J. Biometeorol., (2010); 
+Team A., ASTER Global DEM Validation. lpdaac usgs gov4 accessed 28 July 2009, (2009); 
+Tolika K., Assessing heat waves over Greece using the Excess Heat Factor (EHF), Climate, (2019); 
+Verbeke G., Molenberghs G., Linear Mixed Models for Longitudinal Data, Springer Series in Statistics, Springer Series in Statistics, (2000); 
+Wang Z.-H., Bou-Zeid E., Smith J.A., Application of a sensor network to study the energy budget in urban canopies, Proceedings of 15th Symposium on Meteorological Observation and Instrumentation, Atlanta, (2010); 
+Wicki A., Parlow E., Multiple regression analysis for unmixing of surface temperature data in an urban environment, Remote Sens., (2017); 
+Wicki A., Parlow E., Feigenwinter C., Evaluation and modeling of urban heat island intensity in Basel, Switzerland, Climate, (2018); 
+Zhou Y., Shepherd J.M., Atlanta's urban heat island under extreme heat conditions and potential mitigation strategies, Nat. Hazards, (2010); 
+Zuur A.F., Ieno Elena N., Walker N.J., Saveiev A.A., Smith G.M., Limitations of linear regression, Mixed Effects Models and Extensions in Ecology with R, (2009); 
+Zuur A.F., Ieno E.N., Walker N.J., Saveliev A.A., Smith G.M., Ebooks Corporation, Mixed Effects Models and Extensions in Ecology with R - Mixed Effects Modelling for Nested Data, (2009)
+CORRESPONDENCE ADDRESS: A. Oliveira; IN+ Center for Innovation, Technology and Policy Research, Instituto Superior Técnico, Universidade de Lisboa, Lisboa, Av. Rovisco Pais 1, 1049-001, Portugal; email: anappmoliveira@tecnico.ulisboa.pt
+PUBLISHER: Elsevier B.V.
+ISSN: 00489697
+CODEN: STEVA
+PUBMED ID: 34111797
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Sci. Total Environ.
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Final
+OPEN ACCESS: All Open Access; Hybrid Gold Open Access
+SOURCE: Scopus
+
+Vilão D., Ramos I.L.
+AUTHOR FULL NAMES: Vilão, Daniel (59387462800); Ramos, Isabel Loupa (58872048900)
+59387462800; 58872048900
+Lisbon Urban Climate: Statistical Analysis/Approach for Urban Heat Island Effect Based on a Pioneering Urban Meteorological Network
+(2024) Atmosphere, 15 (10), art. no. 1177, Cited 3 times.
+DOI: 10.3390/atmos15101177
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85207655862&doi=10.3390%2Fatmos15101177&partnerID=40&md5=92246834bd73b931df91e039ed6d4aeb
+
+AFFILIATIONS: Divisão de Meteorologia Aeronáutica, Departamento de Meteorologia e Geofísica, Instituto Português do Mar e da Atmosfera, Rua C do Aeroporto, Lisboa, 1749-077, Portugal; Centre for Innovation in Territory, Urbanism and Architecture (CiTUA), Instituto Superior Técnico, Universidade de Lisboa, Lisboa, 1000-042, Portugal
+ABSTRACT: The urban heat island (UHI) effect is a widely recognized phenomenon consisting of heat accumulation by dense urban construction and human activities, resulting in higher temperatures across urban areas compared to their surroundings. This article aims to quantify the UHI effect on several areas throughout the city of Lisbon, Portugal, with the main goal of validating, evaluating, and reinforcing urban climate adaptation and resilience strategies proposed in the recent scientific literature. A set of nine quality-controlled weather stations from the “Lisboa Aberta” network that are compliant with the World Meteorological Organization (WMO) standards and installation requirements were used to characterize Lisbon’s UHI, in comparison to a reference weather station from the Instituto Português do Mar e da Atmosfera (IPMA), located at Lisbon Airport. By applying a principal component analysis (PCA) in an innovative way to 10 urban indexes, it is shown that the thermal inertia in Lisbon’s urban areas is positively correlated with the UHI intensity and urban density, regardless of the daily heating/cooling cycle. Furthermore, the results show that land use also has an impact on the UHI effect, with continuous, vertical building areas showing the greatest deviations in comparison to the reference, averaging +1.8 °C. Contrastingly, horizontal building areas reveal an average deviation of +1.3 °C, with sparse, discontinuously built areas representing an average UHI effect of +0.2 °C. Finally, through a climatope analysis, it is determined that, across Lisbon, high-density urban areas and ventilation corridors are responsible for inducing average UHI effects of +1.7 °C and +0.2 °C, respectively. © 2024 by the authors.
+AUTHOR KEYWORDS: adaptation measures; climate resilience; climatopes; thermal comfort; urban heat island
+INDEX KEYWORDS: Lisboa [Portugal]; Lisbon; Portugal; Weather information services; Adaptation measure; Building areas; Climate resilience; Climatope; Thermal; Urban areas; Urban climates; Urban heat island; Urban Heat Island Effects; Weather stations; building; heat island; principal component analysis; temperature effect; urban climate; ventilation; Thermal comfort
+REFERENCES: Milosevic D.D., Savic S.M., Markovic V., Arsenovic D., Secerov I., Outdoor human thermal comfort in local climate zones of Novi Sad (Serbia) during heat wave period, Hung. Geogr. Bull, 65, pp. 129-137, (2016); 
+Huang K.-T., Yang S.-R., Matzarakis A., Lin T.-P., Identifying outdoor thermal risk areas and evaluation of future thermal comfort concerning shading orientation in a traditional settlement, Sci. Total Environ, 626, pp. 567-580, (2018); 
+Huang C.-H., Tsai H.-H., Chen H.-C., Influence of weather factors on thermal comfort in subtropical urban environments, Sustainability, 12, (2020); 
+Kim Y.J., Brown R.D., A multilevel approach for assessing the effects of microclimatic urban design on pedestrian thermal comfort: The High Line in New York, Build. Environ, 205, (2021); 
+Alcoforado M., Lopes A., Andrade H., Vasconcelos J., Orientações Climáticas Para o Ordenamento em Lisboa, pp. 60-61, (2005); 
+Alcoforado M., Andrade H., Clima e Saúde na cidade. Implicações para o ordenamento, A Cidade e a Saúde, pp. 99-118, (2007); 
+Andrade H., O clima urbano-natureza, escalas de análise e aplicabilidade, Finisterra, 40, (2005); 
+Alcoforado M.-J., Andrade H., Lopes A., Vasconcelos J., Application of climatic guidelines to urban planning, Landsc. Urban Plan, 90, pp. 56-65, (2009); 
+Lopes A., Alves E., Alcoforado M.J., Machete R., Lisbon Urban Heat Island Updated: New Highlights about the Relationships between Thermal Patterns and Wind Regimes, Adv. Meteorol, 2013, (2013); 
+Alcoforado M.J., Andrade H., Lopes A., Urban Climate Maps in Lisbon, Portugal, Urban Climatic Map—An Information Tool for Sustainable Urban Planning (Chinese Version), pp. 95-110, (2012); 
+Soares P.M.M., Cardoso R.M., Semedo A., Chinita M.J., Ranjha R., Climatology of the Iberia coastal low-level wind jet: Weather research forecasting model high-resolution results, Tellus A Dyn. Meteorol. Oceanogr, 66, (2014); 
+Lima D.C., Bento V.A., Lemos G., Nogueira M., Soares P.M., A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal—Part II: Sectoral climate indices, Clim. Serv, 30, (2023); 
+Lopes A., Saraiva J., Alcoforado M., Urban boundary layer wind speed reduction in summer due to urban growth and environmental consequences in Lisbon, Environ. Model. Softw, 26, pp. 241-243, (2011); 
+Alcoforado M.-J., Andrade H., Nocturnal urban heat island in Lisbon (Portugal): Main features and modelling attempts, Theor. Appl. Clim, 84, pp. 151-159, (2006); 
+Reis C., A Eficiência Térmica no Potencial de Arrefecimento de dois Espaços Verdes em Lisboa, Master’s Thesis, (2018); 
+London’s Urban Heat Island: A Summary for Decision Makers, (2006); 
+Rutledge K., Ramroop T., Boudreau D., McDaniel M., Teng S., Sprout E., Costa H., Urban Heat Island, (2011); 
+Sabnis G., Green Building with Concrete: Sustainable Design and Construction, (2015); 
+Oke T.R., The energetic basis of the urban heat island, Q. J. R. Meteorol. Soc, 108, pp. 1-24, (1982); 
+Roth M., Oke T.R., Turbulent transfer relationships over an urban surface. I. Spectral characteristics, Q. J. R. Meteorol. Soc, 119, pp. 1071-1104, (1993); 
+Garratt J., Boundary layer climates, Earth-Sci. Rev, 27, (1987); 
+Alverson K., Bailey W.G., Oke T.R., Rouse W.R., The surface climates of Canada, Arct. Alp. Res, 30, (1997); 
+Voogt J.A., Oke T.R., Thermal remote sensing of urban climates, Remote Sens. Environ, 86, pp. 370-384, (2003); 
+Oke T., Mills G., Christen A., Voogt J., Urban Climate, pp. 156-158, (2017); 
+Oliveira A., Lopes A., Correia E., Niza S., Soares A., Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal, Atmosphere, 12, (2021); 
+Lopes A., O sobreaquecimento das cidades. Causas e medidas para a mitigação da ilha de calor de Lisboa, Territorium, 15, pp. 39-52, (2008); 
+Andrade H., Alcoforado M.-J., Microclimatic variation of thermal comfort in a district of Lisbon (Telheiras) at night, Theor. Appl. Clim, 92, pp. 225-237, (2007); 
+Arnfield A., Two decades of urban climate research: A review of turbulence, exchanges of energy and water, and the urban heat island, Int. J. Climatol. A J. R. Meteorol. Soc, 23, pp. 1-26, (2003); 
+Oliveira S., Andrade H., An initial assessment of the bioclimatic comfort in an outdoor public space in Lisbon, Int. J. Biometeorol, 52, pp. 69-84, (2007); 
+Stewart I.D., Oke T.R., Local Climate Zones for Urban Temperature Studies, Bull. Am. Meteorol. Soc, 93, pp. 1879-1900, (2012); 
+Geletic J., Lehnert M., Savic S., Milosevic D., Modelled spatiotemporal variability of outdoor thermal comfort in local climate zones of the city of Brno, Czech Republic, Sci. Total Environ, 624, pp. 385-395, (2018); 
+Lau K.K.-L., Shi Y., Ng E.Y.-Y., Dynamic response of pedestrian thermal comfort under outdoor transient conditions, Int. J. Biometeorol, 63, pp. 979-989, (2019); 
+Lau K.K.-L., Tan Z., Morakinyo T.E., Ren C., Outdoor Thermal Comfort in Urban Environment: Assessments and Applications in Urban Planning and Design, (2022); 
+Unger J., Skarbit N., Gal T., Evaluation of outdoor human thermal sensation of local climate zones based on long-term database, Int. J. Biometeorol, 62, pp. 183-193, (2018); 
+Lopes A., Vasconcelos J., Correia E., Identificação das ilhas de calor urbano e simulação para as áreas críticas da cidade de Lisboa, Fase 3—Relatório Final de Cenarização e Mapeamento de Medidas de Mitigação das Ilhas de Calor Urbano, (2020); 
+Oke T., Initial Guidance to Obtain Representative Meteorological Observations at Urban Sites, (2004); 
+Maroco J., Análise Estatística—Com Utilização do SPSS, (2007); 
+Chang J., Shoshany M., Mediterranean shrublands biomass estimation using Sentinel-1 and Sentinel-2, Proceedings of the 2016 IEEE International Geoscience and Remote Sensing Symposium (IGARSS), pp. 5300-5303, (2016); 
+Andrade H., Bioclima Humano e Temperatura do ar em Lisboa, (2003); 
+Lopes A., Modificações no Clima de Lisboa Como Consequência do Crescimento Urbano. Vento, ilha de calor de Superfície e Balanço Energético, Tese de Doutoramento em Geografia Física Apresentada à Faculdade de Letras da Universidade de Lisboa, (2003); 
+Alcoforado M.J., Lopes A., Andrade H., Urban Climatic Map Studies in Portugal: Lisbon, The Urban Climatic Map for Sustainable Urban Living, (2015); 
+Foshag K., Aeschbach N., Hofle B., Winkler R., Siegmund A., Aeschbach W., Viability of public spaces in cities under increasing heat: A transdisciplinary approach, Sustain. Cities Soc, 59, (2020); 
+Reis C., Lopes A., Correia E., Fragoso M., Local weather types by thermal periods: Deepening the knowledge about Lisbon’s urban climate, Atmosphere, 11, (2020); 
+Oliveira S., Vaz T., Andrade H., Perception of termal comfort by users of urban green areas in Lisbon, Finisterra—Rev. Port. De Geogr, XLIX, pp. 113-131, (2014); 
+Karimi A., Mohammad P., Garcia-Martinez A., Moreno-Rangel D., Gachkar D., Gachkar S., New developments and future challenges in reducing and controlling heat island effect in urban areas, Environ. Dev. Sustain, 25, pp. 10485-10531, (2023); 
+Halder B., Karimi A., Mohammad P., Bandyopadhyay J., Brown R.D., Yaseen Z.M., Investigating the relationship between land alteration and the urban heat island of Seville city using multi-temporal Landsat data, Theor. Appl. Clim, 150, pp. 613-635, (2022); 
+Mohammad P., Aghlmand S., Fadaei A., Gachkar S., Gachkar D., Karimi A., Evaluating the role of the albedo of material and vegetation scenarios along the urban street canyon for improving pedestrian thermal comfort outdoors, Urban Clim, 40, (2021)
+CORRESPONDENCE ADDRESS: D. Vilão; Divisão de Meteorologia Aeronáutica, Departamento de Meteorologia e Geofísica, Instituto Português do Mar e da Atmosfera, Lisboa, Rua C do Aeroporto, 1749-077, Portugal; email: daniel.vilao@ipma.pt
+PUBLISHER: Multidisciplinary Digital Publishing Institute (MDPI)
+ISSN: 20734433
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Atmosphere
+DOCUMENT TYPE: Article
+PUBLICATION STAGE: Final
+OPEN ACCESS: All Open Access; Gold Open Access; Green Open Access
+SOURCE: Scopus
+
+García Sánchez F.
+AUTHOR FULL NAMES: García Sánchez, Francisco (57203360202)
+57203360202
+Mainstreaming Adaptation into Urban Planning: Projects and Changes in Regulatory Frameworks for Resilient Cities
+(2022) Palgrave Studies in Sustainable Business in Association with Future Earth, pp. 265 - 289, Cited 6 times.
+DOI: 10.1007/978-3-030-86803-1_12
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-85126451803&doi=10.1007%2F978-3-030-86803-1_12&partnerID=40&md5=981a9563fa425cc32600cc1323ca05ff
+
+AFFILIATIONS: Universidad de Cantabria, Cantabria, Spain
+ABSTRACT: For the last decade, climate change has been a major issue in urban policies and land use planning. Floods, sea-level rise, and heat waves are hitting cities with recurring virulence. Cities’ master plans have successfully integrated greenhouse gas mitigation policies into their regulatory frameworks for the control of both natural and man-made risks. However, climate change adaptation has not been incorporated in the same way. Few cities have taken major steps toward mainstreaming an adaptation that would pave the way to including exposure and vulnerability considerations into urban development. Changes in regulations and ordinances have made it possible to integrate climate risks for greater urban resilience. Cities such as Vienna and Toronto have developed a legal framework to fight against urban heat islands. Lisbon and the American state of Florida have defined urban adaptation areas in flood management strategies. New York has pioneered implementing more flexible ordinances to accommodate urban developments to future sea-level rise. These examples show how urban planning is an effective tool for mainstreaming adaptation strategies. This chapter considers efforts toward integrating climate change adaptation, with initiatives that go beyond sustainable urban development, as part of a new framework of flexible and experimental planning. The need to incorporate flexible planning strategies in line with climate variability will be one of the main challenges for regional and urban planning in the next decades. © 2022, The Author(s), under exclusive license to Springer Nature Switzerland AG.
+AUTHOR KEYWORDS: Adaptation; Climate change; Regulatory framework; Resilience; Urban planning
+REFERENCES: Abel N., Gorddard R., Harman B., Leitch A., Langridge J., Ryan A., Heyenga S., Sea Level Rise, Coastal Development and Planned Retreat: Analytical Framework, Governance Principles and an Australian Case Study, Environmental Science and Policy, 14, 3, pp. 279-288, (2011); 
+Araos M., Berrang-Ford L., Ford J.D., Austin S., Biesbroek R., Lesnikowski A., Climate Change Adaptation Planning in Large Cities: A Systematic Global Assessment, Environmental Science & Policy, 66, pp. 375-382, (2016); 
+Aylett A., Institutionalizing the Urban Governance of Climate Change Adaptation: Results of an International Survey, Urban Climate, 14, pp. 4-16, (2015); 
+Biagini B., Bierbaum R., Stults M., Dobardzic S., McNeeley S., A Typology of Adaptation Actions: A Global Look at Climate Adaptation Actions Financed Through the Global Environment Facility, Global Environmental Change, 25, 1, pp. 97-108, (2014); 
+Birkmann J., Garschagen M., Kraas F., Quang N., Adaptive Urban Governance: New Challenges for the Second Generation of Urban Adaptation Strategies to Climate Change, Sustainability Science, 5, 2, pp. 185-206, (2010); 
+Byrd K., Flint L., Alvarez P., Casey C., Sleeter B., Soulard C., Flint A., Sohl T., Integrated Climate and Land Use Change Scenarios for California Rangeland Ecosystem Services: Wildlife Habitat, Soil Carbon, and Water Supply, Landscape Ecology, 30, 4, pp. 729-750, (2015); 
+Caprotti F., Cowley R., Datta A., Castan-Broto V., Gao E., Georgeson L., Herrick C., Odendaal N., Joss S., The New Urban Agenda: Key Opportunities and Challenges for Policy and Practice, Urban Research & Practice, 10, 3, pp. 367-378, (2017); 
+Carter J.G., Cavan G., Connelly A., Guy S., Handley J., Kazmierczak A., Climate Change and the City: Building Capacity for Urban Adaptation, Progress in Planning, 95, pp. 1-66, (2015); 
+City of Fort Lauderdale Comprehensive Plan, Web Resource:, (2015); 
+Flood Resilience Text Amendment, (2013); 
+Zoning for Coastal Flood Resiliency Planning for Resilient Neighborhoods, New York Department of City Planning, (2019); 
+Toronto Green Standard. Making a Sustainable City Happen. Version 3, Toronto, (2019); 
+Urban Heat Island Strategy. Vienna Environmental Protection Department—MD 22. Municipality of Vienna, (2018); 
+Evans J.P., Resilience, Ecology and Adaptation in the Experimental City, Transactions of the Institute of British Geographers, 36, 2, pp. 223-237, (2011); 
+Galderisi A., Treccozzi E., Green Strategies for Flood Resilient Cities: The Benevento Case Study, Green Urbanism (GU), 37, pp. 655-666, (2017); 
+Garcia F., Planeamiento urbanístico Y Cambio climático: La Infraestruc-Tura Verde Como Estrategia De adaptación. CIUR, 122, pp. 1-101, (2019); 
+Garcia F., Solecki W.D., Ribalaygua C., Climate Change Adaptation in Europe and the United States: A Comparative Approach to Urban Green Spaces in Bilbao and New York City, Land Use Policy, 79, pp. 164-173, (2018); 
+Gopfert C., Wamsler C., Lang W., A Framework for the Joint Institutionalization of Climate Change Mitigation and Adaptation in City Administrations, Mitigation and Adaptation Strategies for Global Change, 24, pp. 1-21, (2019); 
+Hamin E., Gurran N., Emlinger A., Barriers to Municipal Climate Adaptation: Examples from coastal Massachusetts Smaller Cities and Towns, Journal of the American Planning Association, 80, 2, pp. 110-122, (2014); 
+Heikkinen M., Yla-Anttila T., Juhola S., Incremental, Reformistic or Transformational: What Kind of Change Do C40 Cities Advocate to Deal with Climate Change?, Journal of Environmental Policy & Planning, 21, 1, pp. 90-103, (2019); 
+Climate Change: The IPCC Impacts Assessment. Report Prepared for Intergovernmental Panel on Climate Change by Working Group, (1990); 
+Climate Change, (1996); 
+Climate Change, (2001); 
+Climate Change, (2007); 
+Impacts, Adaptation, and Vulnerability. Part A: Global and Sectoral Aspects. Working Group II Contribution to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change (C. B. Field, (2014); 
+Kim Y., Newman G., Climate Change Preparedness: Comparing Future Urban Growth and Flood Risk in Amsterdam and Houston, Sustainability, 11, (2019); 
+Matos M., Public Space Design for Flooding: Facing the Challenges Presented by Climate Change Adaptation, (2016); 
+McPhearson T., Andersson E., Elmqvist T., Frantzeskaki N., Resilience of and Through Urban Ecosystem Services, Ecosystem Services, 12, pp. 152-156, (2015); 
+McVittie A., Cole L., Wreford A., Sgobbi A., Yordi B., Ecosystem-based Solutions for Disaster Risk Reduction: Lessons from European Applications of Ecosystem-Based Adaptation Measures, International Journal of Disaster Risk Reduction, 32, pp. 42-54, (2018); 
+Olazabal M., Chiabai A., Foudi S., Neumann M., Emergence of New Knowledge for Climate Change Adaptation, Environmental Science and Policy, 83, pp. 46-53, (2018); 
+Park S., Marshall N.A., Jakku E., Dowd A., Howden S., Mendham E., Fleming A., Informing Adaptation Responses to Climate Change Through Theories of Transformation, Global Environmental Change, 22, 1, pp. 115-126, (2012); 
+Lisboa P.D.M., Alteração Por Adaptação Do Plano Diretor Municipal De Lisboa, pp. 295-376, (2020); 
+Reckien D., Salvia M., Pietrapertosa F., Simoes S.G., Olazabal M., de Gregorio Hurtado S., Geneletti D., Krkoska-Lorencova E., D'Alonzo V., Krook-Riekkola K., Fokaides P., Ioannou B., Foley A., Orru H., Orru K., Wejs A., Flacke J., Church J., Feliu E., Heidrich O., Dedicated Versus Mainstreaming Approaches in Local Climate Plans in, Europe. Renewable and Sustainable Energy Reviews, 112, pp. 948-959, (2019); 
+Roberts D., O'Donoghue S., Urban Environmental Challenges and Climate Change Action in Durban, South Africa, Environment and Urbanization, 25, 2, pp. 299-319, (2013); 
+Rosentrater L., Representing and Using Scenarios for Responding to Climate Change, Wiley Interdisciplinary Reviews: Climate Change, 1, 2, pp. 253-259, (2010); 
+Rosenzweig C., Solecki W., Hurricane Sandy and Adaptation Pathways in New York: Lessons from a First-responder City, Global Environmental Change, 28, pp. 395-408, (2014); 
+Climate Change and Cities: Second Assessment Report of the Urban Climate Change Research Network, (2018); 
+Runhaar H., Wilk B., Persson A., Uittenbroek C., Wamsler C., Mainstreaming Climate Adaptation: Taking Stock about “What Works” from Empirical Research Worldwide, Regional Environmental Change, 18, 4, pp. 1201-1210, (2018); 
+Schipper E., Climate Change Adaptation and Development: Exploring the Linkages. Norwich. Tyndall Centre Working Paper No.107 July, 13 pp. Tyndall Centre for Climate Change, University of East Anglia, (2007); 
+Shi L., Chu E., Debats J., Explaining Progress in Climate Adaptation Planning Across 156 U.S. Municipalities, Journal of the American Planning Association, 81, 3, pp. 191-201, (2015); 
+Simonet G., The Concept of Adaptation: Interdisciplinary Scope and Involvement in Climate Change, S.A.P.I.EN.S Surveys and Perspectives Integrating Environment and Society, 3, 1, pp. 1-9, (2010); 
+Taedong L., Hughes S., Perceptions of Urban Climate Hazards and Their Effects on Adaptation Agendas, Mitigation and Adaptation Strategies for Global Change, 22, pp. 761-776, (2017); 
+Wagner M., Chhetri N., Sturm M., Adaptive Capacity in Light of Hurricane Sandy: The Need for Policy Engagement, Applied Geography, 50, pp. 15-23, (2014)
+CORRESPONDENCE ADDRESS: F. García Sánchez; Universidad de Cantabria, Cantabria, Spain; email: franciscojose.garcia@unican.es
+PUBLISHER: Springer Nature
+ISSN: 26621320
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Palgrave. Stud. Sustain. Bus. Assoc. Future. Earth.
+DOCUMENT TYPE: Book chapter
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+de Almeida C.R., Gonçalves A., Teodoro A.C.
+AUTHOR FULL NAMES: de Almeida, Cátia Rodrigues (57219530381); Gonçalves, Artur (57195970669); Teodoro, Ana Cláudia (55889370900)
+57219530381; 57195970669; 55889370900
+Analysis of Surface Thermal Behavior in Different Local Climate Zones (LCZ): A Case Study in Bragança (Portugal) (2013-2024)
+(2025) International Conference on Geographical Information Systems Theory, Applications and Management, GISTAM - Proceedings, pp. 157 - 164, Cited 0 times.
+DOI: 10.5220/0013282700003935
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-105003639418&doi=10.5220%2F0013282700003935&partnerID=40&md5=aaf355962c416e44dd7a722c22113d80
+
+AFFILIATIONS: Department of Geosciences, Environment and Land Planning, Faculty of Sciences, University of Porto, Rua Campo Alegre, 687, Porto, 4169-007, Portugal; Earth Sciences Institute (ICT), Pole of the FCUP, University of Porto, Porto, 4169-007, Portugal; CIMO, LA SusTEC, Bragança, 00253, Portugal
+ABSTRACT: The Urban Heat Island (UHI) effect occurs when temperatures in urban areas are higher than surrounding vegetated areas, especially during the sunset and sunrise. UHI impacts include effects on public health and well-being, changes to the local microclimate, and influence on the local biome. This study evaluates the Land Surface Temperature (LST) and the corresponding Surface Urban Heat Island Intensity (SUHIint) across different Local Climate Zones (LCZs) in Bragança (Portugal) from 2013 to 2024, using images from Landsat 8 and 9 data collected with a portable thermal camera on different surfaces to assess thermal behavior across different scales. The results confirm the existence of the UHI effect in Bragança, where vegetated areas exhibit milder temperatures compared to built areas, especially in summer afternoons. Satellite-derived LST data indicate that the lowest temperature was recorded in an LCZ with vegetation, reaching (-7ºC), while the highest minimum temperature was observed in an LCZ with higher density of anthropogenic elements (-3ºC). Thermal camera measurements showed that surfaces such as asphalt and exposed soil reached 80 ºC in the morning and remained above 60ºC in the afternoon. These findings underscore the importance of considering mitigation measures, such as increasing vegetation in urbanized areas or replacing impervious surfaces. © 2025 by SCITEPRESS - Science and Technology Publications, Lda.
+AUTHOR KEYWORDS: Albedo; Land Surface Temperature (LST); Land Use and Land Cover (LULC); Remote Sensing (RS); Surface Urban Heat Island (SUHI); Urban Heat Island (UHI)
+INDEX KEYWORDS: Soil temperature; Surface stress; Surface temperature; Temperature indicating cameras; Albedo; Land surface temperature; Land use and land cover; Remote sensing; Remote-sensing; Surface urban heat island; Surface urban heat islands; Urban heat island; Land surface temperature
+FUNDING DETAILS: Fundação para a Ciência e a Tecnologia, FCT
+FUNDING DETAILS: MCTES, UIDB/00690/2020
+FUNDING TEXT 1: This work was supported by national funds through FCT/MCTES (PIDDAC): CIMO, UIDB/00690/2020 (DOI: 10.54499/UIDB/00690/2020) and UIDP/ 00690/2020 (DOI: 10.54499/UIDP/00690/2020); and SusTEC, LA/P/0007/2020 (DOI: 10.54499/LA/ P/0007/2020). The authors are grateful to the Foundation for Science and Technology, I.P., projects UIDB/04683/2020 (https://doi.org/10.54499/UIDB/04683/2020), IDP/04683/2020 (https://doi.org/10.54499/ UIDP/04683/2020. C\u00E1tia Rodrigues de Almeida was financially supported by Portuguese national funds through FCT (Grant: PRT/BD/153518/2021).
+REFERENCES: Almeida C. R., Furst L., Goncalves A., Teodoro A. C., Remote Sensing Image-Based Analysis of the Urban Heat Island Effect in Bragança, Portugal, Environments - MDPI, 9, 8, (2022); 
+Almeida C. R., Garcia N., Campos J. C., Alirio J., Arenas-Castro S., Goncalves A., Sillero N., Teodoro A. C., Time-series analyses of land surface temperature changes with Google Earth Engine in a mountainous region, Heliyon, 9, 8, (2023); 
+Almeida C. R., Teodoro A. C., Goncalves A., Study of the Urban Heat Island (UHI) Using Remote Sensing Data/Techniques: A Systematic Review, Environments, 8, 10, (2021); 
+Barcelo A. M., Nunes L. F., Iberian Climate Atlas 1971-2000, Atlas Clim{á}tico Ib{é}rico - Iberian Climate Atlas, (2009); 
+Braganca M., Estratégia Municipal de Adaptação às Alterações Climáticas; 
+Cai G., Liu Y., Du M., Impact of the 2008 Olympic Games on urban thermal environment in Beijing, China from satellite images, Sustainable Cities and Society, 32, pp. 212-225, (2017); 
+Coakley J. A., Reflectance and Albedo, Surface, Encyclopedia of Atmospheric Sciences, pp. 1914-1923, (2003); 
+Dai Z., Guldmann J. M., Hu Y., Thermal impacts of greenery, water, and impervious structures in Beijing’s Olympic area: A spatial regression approach, Ecological Indicators, 97, pp. 77-88, (2019); 
+Du H., Song X., Jiang H., Kan Z., Wang Z., Cai Y., Research on the cooling island effects of water body: A case study of Shanghai, China, Ecological Indicators, 67, pp. 31-38, (2016); 
+Ilhas de calor; 
+Errea C. L., Almeida C. R., Goncalves A., Teodoro A. C., Remote Sensing Analysis of the Surface Urban Heat Island Effect in Vitoria-Gasteiz, 1985 to 2021, Remote Sensing, 15, 12, (2023); 
+French A. N., Inamdar A., Land cover characterization for hydrological modelling using thermal infrared emissivities, International Journal of Remote Sensing, 31, 14, pp. 3867-3883, (2010); 
+Goncalves A., Ornellas G., Ribeiro A. C., Maia F., Rocha A., Feliciano M., Urban cold and Heat Island in the City of Bragança (Portugal), Climate, 6, 3, pp. 1-14, (2018); 
+Goncalves A., Ribeiro A. C., Feliciano M., Maia F., Clima Urbano de la Ciudad de Bragança, (2014); 
+Hurni K., Heinimann A., Wursch L., Google Earth Engine Image Pre-processing Tool: Background and Methods, (2017); 
+Imhoff M. L., Zhang P., Wolfe R. E., Bounoua L., Remote sensing of the urban heat island effect across biomes in the continental USA, Remote Sensing of Environment, 114, 3, pp. 504-513, (2010); 
+Censos 2021; 
+Marien B., Balzarolo M., Dox I., Leys S., Lorene M. J., Geron C., Portillo-Estrada M., AbdElgawad H., Asard H., Campioli M., Detecting the onset of autumn leaf senescence in deciduous forest trees of the temperate zone, New Phytologist, 224, 1, pp. 166-176, (2019); 
+Menezes G. de O., Análise do Clima Urbano da Cidade de Bragança (2012-2016): Estudo da Ilha de Calor [Instituto Politécnico de Bragança], (2017); 
+Miles V., Esau I., Surface urban heat islands in 57 cities across different climates in northern Fennoscandia, Urban Climate, 31, (2020); 
+Mullerova D., Williams M., Satellite Monitoring of Thermal Performance in Smart Urban Designs, Remote Sensing, 11, 19, (2019); 
+Earth Engine Data Catalog - Landsat; 
+NASA Applied Remote Sensing Training (ARSET) program; 
+Nations U., The 17 Goals; 
+Oke T. R., The energetic basis of the urban heat island, Quarterly Journal of the Royal Meteorological Society, 108, 455, pp. 1-24, (1982); 
+Oke T. R., Boundary Layer Climates, (1987); 
+Oke T. R., Street design and urban canopy layer climate, Energy and Buildings, 11, 1-3, pp. 103-113, (1988); 
+Oke T. R., Mills G., Christen A., Voogt J. A., Energy Balance, (2017); 
+World population prospects 2019, 141, (2019); 
+Pacheco A. P., Sensoriamento Remoto na Faixa espectral do Infravermelho termal (8 - 12 µm), Revista Da Comissão Brasileira de Geodésia, (2001); 
+Rose G., Satellite Monitoring of Thermal Performance in Smart Urban Designs, The Routledge Companion to Urban Imaginaries, Figure, 1, pp. 103-112, (2019); 
+Saher R., Stephen H., Ahmad S., Understanding the summertime warming in canyon and non-canyon surfaces, Urban Climate, 38, (2021); 
+Stewart I. D., Oke T. R., Local climate zones for urban temperature studies, Bulletin of the American Meteorological Society, 93, 12, pp. 1879-1900, (2012); 
+Tang J., Di L., Xiao J., Lu D., Zhou Y., Impacts of land use and socioeconomic patterns on urban heat island, International Journal of Remote Sensing, 38, 11, pp. 3445-3465, (2017); 
+Landsat Missions; 
+Landsat Missions; 
+User manual - HTMercury33; 
+Voogt J., Oke T., Thermal remote sensing of urban climates, Remote Sensing of Environment, 86, 3, pp. 370-384, (2003); 
+Weng Q., Fractal analysis of satellite-detected urban heat island effect, Photogrammetric Engineering and Remote Sensing, 69, 5, pp. 555-566, (2003); 
+Weng Q., Fu P., Modeling diurnal land temperature cycles over Los Angeles using downscaled GOES imagery, ISPRS Journal of Photogrammetry and Remote Sensing, 97, pp. 78-88, (2014); 
+Weng Q., Lu D., Schubring J., Estimation of land surface temperature-vegetation abundance relationship for urban heat island studies, Remote Sensing of Environment, 89, 4, pp. 467-483, (2004); 
+Yu K., Chen Y., Wang D., Chen Z., Gong A., Li J., Study of the Seasonal Effect of Building Shadows on Urban Land Surface Temperatures Based on Remote Sensing Data, Remote Sensing, 11, 5, (2019); 
+Zheng H., Chen Y., Pan W., Cai Y., Chen Z., Impact of Land Use/Land Cover Changes on the Thermal Environment in Urbanization: A Case Study of the Natural Wetlands Distribution Area in Minjiang River Estuary, China, Polish Journal of Environmental Studies, 28, 4, pp. 3025-3041, (2019); 
+Zhou D., Xiao J., Bonafoni S., Berger C., Deilami K., Zhou Y., Frolking S., Yao R., Qiao Z., Sobrino J. A., Satellite remote sensing of surface urban heat islands: Progress, challenges, and perspectives, Remote Sensing, 11, 1, pp. 1-36, (2019)
+EDITORS: Lucas R., Ragia L.
+PUBLISHER: Science and Technology Publications, Lda
+SPONSORS: Institute for Systems and Technologies of Information, Control and Communication (INSTICC)
+CONFERENCE NAME: 11th International Conference on Geographical Information Systems Theory, Applications and Management, GISTAM 2025
+CONFERENCE DATE: 1 April 2025 through 3 April 2025
+CONFERENCE LOCATION: Porto
+CONFERENCE CODE: 208285
+ISSN: 2184500X
+ISBN: 978-989758741-2
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: International Conference on Geographical Information Systems Theory, Applications and Management, GISTAM - Proceedings
+DOCUMENT TYPE: Conference paper
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
+Fonseca F., Silva L.T., Martins S., Almeida M., Reis C., Lopes H.
+AUTHOR FULL NAMES: Fonseca, F. (24767291400); Silva, L.T. (7202198033); Martins, S. (59713518700); Almeida, M. (7202362683); Reis, C. (56030673800); Lopes, H. (57204158098)
+24767291400; 7202198033; 59713518700; 7202362683; 56030673800; 57204158098
+The Role of Vegetation in Attenuating the Urban Heat Island (UHI): A Case Study in Guimarães, Portugal
+(2025) Studies in Systems, Decision and Control, 230, pp. 497 - 510, Cited 1 times.
+DOI: 10.1007/978-3-031-82166-0_39
+https://www.scopus.com/inward/record.uri?eid=2-s2.0-105001411083&doi=10.1007%2F978-3-031-82166-0_39&partnerID=40&md5=6ccbd5d2f6da1d5849657ddb663c7a71
+
+AFFILIATIONS: Centre for Territory, Environment and Construction (CTAC), School of Engineering, University of Minho, Guimarães, Portugal; School of Engineering, Centre for Territory, Environment and Construction (CTAC) and Lab2PT—Landscape, Heritage and Territory Laboratory, IN2PAST, University of Minho, Guimarães, Portugal; Lab2PT – Landscape, Heritage and Territory Laboratory/IN2PAST, University of Minho, Guimarães, Portugal; Department of Civil Engineering, University of Minho, Guimarães, Portugal; Construct/INEGI, Faculty of Engineering (FEUP), University of Porto, Porto, Portugal; Lab2PT – Landscape, Heritage and Territory Laboratory, IN2PAST/Department of Geography /ICS, University of Minho, Guimarães, Portugal
+ABSTRACT: The Urban Heat Island (UHI) phenomenon, characterized by elevated temperatures in urban areas compared to their surroundings, is caused by the high density of impervious surfaces in built-up areas, which absorb and retain heat, and by the concentration of heat-generating activities in urban spaces. UHI can compromise occupational safety by increasing heat stress, reducing productivity, and raising the risk of accidents. This study analyzes the role of vegetation in attenuating the UHI effect by focusing on the city of Guimarães, Portugal. For this purpose, two transects traversing urban and vegetated spaces were selected in the central area of Guimarães, where air temperature and humidity data was collected. Thermal imagery from LANDSAT 8 was also utilized to analyze the land surface temperature (LST) of different land covers. The results indicated that built-up spaces consistently exhibited higher air temperatures compared to the average (up to 2.5 °C), with LST values were up to 8 °C higher than those of vegetated spaces. The study offers further evidence supporting vegetation as a nature-based solution that can effectively mitigate the adverse health and environmental impacts of UHI. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2025.
+AUTHOR KEYWORDS: Green infrastructure; Sustainability; Urban climate; Urban heat island
+REFERENCES: Akkose G., Akgul C.M., Dino I.G., Educational building retrofit under climate change and urban heat island effect, J. Build. Eng., 40, (2021); 
+Andrade C., Contente J., Köppen’s climate classification projections for the Iberian Peninsula, Clim. Res., 81, pp. 71-89, (2020); 
+Cristobal J., Jimenez-Munoz J.C., Prakash A., Mattar C., Skokovic D., Sobrino J.A., An improved single-channel method to retrieve land surface temperature from the Landsat-8 thermal band, Remote Sens, 10, 3, (2018); 
+Cuerdo-Vilches T., Diaz J., Lopez-Bueno J.A., Luna M., Navas M., Miron I., Linares C.; 
+Developments and Forecasts on Continuing Urbanization, (2019); 
+Fang Z., Zhang P., Wu P., Li L., Zheng Z., Effects of Different Metabolic Rates on Thermal Comfort in a Warmer Thermal Environment.; 
+Feitosa R.C., Wilkinson S.J., Small-Scale Experiments of Seasonal Heat Stress Attenuation through a Combination of Green Roof and Green Walls; 
+Flores-Larsen S., Filippin C., Energy efficiency, thermal resilience, and health during extreme heat events in low-income housing in Argentina, Energy Build, 231, (2021); 
+Fonseca F., Paschoalino M., Silva L., Health and Well-Being Benefits of Outdoor and Indoor Vertical Greening Systems: A Review; 
+Hooyberghs H., Verbeke S., Lauwaet D., Costa H., Floater G., de Ridder K., Influence of climate change on summer cooling costs and heat stress in urban office buildings, Clim. Change, 144, 4, pp. 721-735, (2017); 
+Jimenez-Munoz J.C., Sobrino J.A., Skokovic D., Mattar C., Cristobal J.; 
+Khomenko S., Cirach M., Pereira-Barboza E., Mueller N., Barrera-Gomez J., Rojas-Rueda D., de Hoogh K., Hoek G., Nieuwenhuijsen M., Premature mortality due to air pollution in European cities: A health impact assessment, Lancet Planetary Health, 5, 3, pp. e121-e134, (2021); 
+Lauwaet D., Berckmans J., Hooyberghs H., Wouters H., Driesen G., Lefebre F., de Ridder K., High resolution modelling of the urban heat island of 100 European cities, Urban Clim, 54, (2024); 
+Leal Filho W., Icaza L.E., Neht A., Klavins M., Morgan E.A., Coping with the impacts of urban heat islands. A literature based study on understanding urban heat vulnerability and the need for resilience in cities in a global climate change context, J. Clean. Prod., 171, pp. 1140-1149, (2018); 
+Lemus-Canovas M., Martin-Vide J., Moreno-Garcia M., Lopez-Bustins J., Estimating Barcelona’s metropolitan daytime hot and cold poles using Landsat-8 Land surface temperature, Sci. Total Environ., 699, (2020); 
+Liu W., Zhao H., Sun S., Xu X., Huang T., Zhu J., Green space cooling effect and contribution to mitigate heat Island effect of surrounding communities in Beijing metropolitan area, Front. Public Health, 10, (2022); 
+Lowe S.A., An energy and mortality impact assessment of the urban heat island in the US, Environ. Impact Assess. Rev., 56, pp. 139-144, (2016); 
+Marando F., Heris M.P., Zulian G., Udias A., Mentaschi L., Chrysoulakis N., Parastatidis D., Maes J., Urban heat island mitigation by green infrastructure in European Functional Urban Areas, Sustain. Cities Soc., 77, (2022); 
+Orsetti E., Tollin N., Lehmann M., Valderrama V., Morato J.; 
+Parastatidis D., Mitraka Z., Chrysoulakis N., Abrams M.; 
+Pogacar T., Casanueva A., Kozjek K., Ciuha U., Mekjavic I.B., Kajfez Bogataj L., Crepinsek Z., The effect of hot days on occupational heat stress in the manufacturing industry: Implications for workers’ well-being and productivity, Int. J. Biometeorol., 62, pp. 1251-1264, (2018); 
+Qiao Z., Tian G., Zhang L., Xu X., Influences of urban expansion on urban heat island in Beijing during 1989–2010. Adv, Meteorol, (2014); 
+Spector J.T., Masuda Y.J., Wolff N.H., Calkins M., Seixas N., Heat exposure and occupational injuries: Review of the literature and implications [Review], Curr. Environ. Health Rep, 6, 4, pp. 286-296, (2019); 
+Yadav N., Rajendra K., Awasthi A., Singh C., Bhushan B., Systematic exploration of heat wave impact on mortality and urban heat Island: A review from 2000 to 2022, Urban Clim, 51, (2023); 
+Zhou W., Yu W., Zhang Z., Cao W., Wu T., How can urban green spaces be planned to mitigate urban heat island effect under different climatic backgrounds? A threshold-based perspective, Sci. Total Environ., 890, (2023)
+CORRESPONDENCE ADDRESS: L.T. Silva; School of Engineering, Centre for Territory, Environment and Construction (CTAC) and Lab2PT—Landscape, Heritage and Territory Laboratory, IN2PAST, University of Minho, Guimarães, Portugal; email: lsilva@civil.uminho.pt
+PUBLISHER: Springer Science and Business Media Deutschland GmbH
+ISSN: 21984182
+LANGUAGE OF ORIGINAL DOCUMENT: English
+ABBREVIATED SOURCE TITLE: Stud. Syst. Decis. Control
+DOCUMENT TYPE: Book chapter
+PUBLICATION STAGE: Final
+SOURCE: Scopus
+
